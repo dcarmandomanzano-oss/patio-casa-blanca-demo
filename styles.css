@@ -599,14 +599,14 @@ button { font-family: inherit; cursor: pointer; }
   max-width: 235px;
 }
 .chip-top {
-  top: 8%;
-  left: -10%;
-  transform: translateZ(90px);
+  top: 16px;
+  left: 14px;
+  transform: translateZ(65px);
 }
 .chip-bottom {
-  bottom: 7%;
-  right: -10%;
-  transform: translateZ(105px);
+  bottom: 16px;
+  right: 14px;
+  transform: translateZ(85px);
 }
 .chip-label {
   font-size: 0.64rem;
@@ -1186,8 +1186,8 @@ button { font-family: inherit; cursor: pointer; }
     padding: 0.45rem 0.65rem;
     max-width: 170px;
   }
-  .chip-top { left: -18px; top: 6%; }
-  .chip-bottom { right: -18px; bottom: 4%; }
+  .chip-top { left: 10px; top: 12px; }
+  .chip-bottom { right: 10px; bottom: 12px; }
   .chip-price { font-size: 1rem; }
   .chip-val { font-size: 0.7rem; }
 
