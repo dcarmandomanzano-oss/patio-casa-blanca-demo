@@ -1301,3 +1301,95 @@ button { font-family: inherit; cursor: pointer; }
   .ce-cats { grid-template-columns: 1fr; margin: 1.6rem 0 1.8rem; }
   .ce-cats li { font-size: 1.28rem; }
 }
+
+/* =====================================================
+   AGENTE IA DE RESERVAS
+   ===================================================== */
+#chatSlot { min-width: 0; }
+.agent-fab {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 120;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 154, 91, 0.6);
+  background: linear-gradient(135deg, #1d1712, #0d0b09);
+  color: var(--ivory);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 0 4px rgba(201, 154, 91, 0.08);
+  transition: transform 0.2s ease;
+}
+.agent-fab:hover { transform: translateY(-2px); }
+.agent-fab-ico { color: var(--amber-bright); font-size: 1rem; }
+.agent-fab-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 8px #4ade80;
+}
+.agent-open .agent-fab { display: none; }
+
+.agent-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  display: none;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 1.25rem;
+  background: rgba(5, 4, 4, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.agent-overlay.open { display: flex; }
+.agent-overlay .chat-panel {
+  width: min(440px, 100%);
+  max-height: min(720px, calc(100svh - 2.5rem));
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.agent-overlay .chat-messages { flex: 1; max-height: none; min-height: 220px; }
+.agent-close {
+  position: absolute;
+  top: 1.6rem;
+  right: 1.7rem;
+  z-index: 2;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: rgba(11, 10, 9, 0.8);
+  color: var(--ivory);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.chat-messages { min-height: 240px; }
+.msg-btn.agent-wa {
+  width: 100%;
+  justify-content: center;
+  padding: 0.85rem 1rem;
+  font-size: 0.84rem;
+  background: #25d366;
+  border-color: #25d366;
+  color: #062b14;
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.25);
+}
+.agent-final { flex-direction: column; align-items: stretch; }
+
+@media (max-width: 980px) {
+  .agent-fab { right: 0.9rem; bottom: 0.9rem; padding: 0.75rem 1.05rem; }
+  .agent-overlay { padding: 0; align-items: stretch; }
+  .agent-overlay .chat-panel {
+    width: 100%;
+    max-height: 100svh;
+    height: 100svh;
+    border-radius: 0;
+  }
+  .agent-close { top: 1rem; right: 1rem; }
+}

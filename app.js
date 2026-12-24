@@ -668,118 +668,575 @@
     })
     .catch((err) => console.error("Error cargando carta:", err));
 
-  // ASISTENTE / CHAT DE RESERVAS (ES / EN / PT -> ESPAÑOL)
+  // ======================================================
+  // AGENTE IA DE RESERVAS (ES / EN / PT) -> WhatsApp en español
+  // ======================================================
+  const WA_PHONE = "56998604030";
+  const DRIVE_CARTA = "https://drive.google.com/file/d/18wsHgrFN-8ImzektPHoYpL5p076RQoyh/view";
+  const IG_URL = "https://www.instagram.com/patiocasablancabarcl/";
+  const waLink = (msg) => "https://api.whatsapp.com/send?phone=" + WA_PHONE + "&text=" + encodeURIComponent(msg);
+
+  const A = {
+    es: {
+      title: "Agente IA · Patio Casa Blanca",
+      fab: "Agente IA",
+      welcome: "¡Hola! Soy el Agente IA de Patio Casa Blanca 🍷\nPuedo responder tus dudas sobre horarios, Happy Hour, carta, ubicación y armar tu reserva.\n\nPrueba escribir, por ejemplo:\n«Quiero reservar para 6 personas el sábado a las 21:00 en el patio»",
+      chips: { reservar: "Reservar mesa", horarios: "Horarios y Happy Hour", carta: "Ver Carta", grupos: "Cumpleaños / Grupos", ubicacion: "¿Dónde están?" },
+      chipText: { reservar: "Quiero reservar una mesa", horarios: "¿Cuáles son los horarios y el Happy Hour?", carta: "Quiero ver la carta", grupos: "Quiero celebrar un cumpleaños o reservar para un grupo", ubicacion: "¿Dónde están?" },
+      hours: "Horarios de Patio Casa Blanca:\n• Martes a jueves: 16:30 – 01:00\n• Viernes y sábado: 12:00 – 04:00\n• Domingo: 14:00 – 00:00\n• Lunes: cerrado\n\n🥂 Happy Hour: martes a jueves todo el día; viernes y sábado de 12:00 a 21:30.",
+      loc: "Estamos en Av. Valparaíso 88, Viña del Mar, justo frente a Club San Pedro y a pasos del centro de Viña.",
+      maps: "Cómo llegar (Google Maps)",
+      carta: "En nuestra carta encontrarás la Sangría de la Casa, coctelería de autor, cervezas, tablas y picoteos para compartir. Puedes ver la carta oficial completa con todos los precios vigentes aquí:",
+      cartaBtn: "Ver Carta Oficial (PDF)",
+      groups: "¡Con gusto! Las reservas, cumpleaños y grupos se coordinan rápido aquí mismo y se confirman por WhatsApp al +56 9 9860 4030.\nPara mesas en el Patio, la Terraza o el Salón, grupos grandes, decoración o disponibilidad exacta, el equipo te lo confirma directo al recibir tu WhatsApp.\n\nCuéntame: ¿a nombre de quién, qué día, a qué hora y para cuántas personas?",
+      unconfirmed: "Ese detalle lo confirma directamente el equipo de Patio Casa Blanca por WhatsApp al +56 9 9860 4030. Si quieres, te preparo el mensaje.",
+      askTeam: "Preguntar al equipo por WhatsApp",
+      fallback: "Puedo ayudarte con horarios, Happy Hour, la carta, cómo llegar, cumpleaños y grupos, o armar tu reserva. Por ejemplo: «Mesa para 4 el viernes a las 21:00».",
+      startReserve: "¡Perfecto, armemos tu reserva! ",
+      ask: { name: "¿A nombre de quién queda la reserva?", guests: "¿Para cuántas personas sería?", day: "¿Qué día te gustaría venir?", time: "¿A qué hora?", zone: "¿Qué ambiente prefieres?" },
+      gotIt: "Anotado",
+      zones: { patio: "Patio interior con guirnaldas", terraza: "Terraza", salon: "Salón interior / Barra", lounge: "Salón Lounge", any: "Sin preferencia" },
+      zoneChips: { patio: "Patio", terraza: "Terraza", salon: "Salón / Barra", lounge: "Lounge", any: "Sin preferencia" },
+      days: ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"],
+      today: "hoy", tomorrow: "mañana",
+      monday: "Ojo: los lunes Patio Casa Blanca está cerrado. ¿Te acomoda otro día?",
+      summaryTitle: "Este es el resumen de tu reserva:",
+      labels: { name: "Nombre", day: "Día", time: "Hora", guests: "Personas", zone: "Ambiente", occasion: "Ocasión" },
+      pending: "Queda pendiente de confirmación por el equipo.",
+      sendWa: "Enviar reserva por WhatsApp (+56 9 9860 4030)",
+      edit: "Cambiar datos",
+      copy: "Copiar mensaje",
+      copied: "¡Copiado!",
+      waNote: "El mensaje para el local va en español:",
+      occasions: { cumpleanos: "Cumpleaños", grupo: "Grupo / celebración", after: "After office", aniversario: "Aniversario" },
+      placeholder: "Escribe tu pregunta o los datos de tu reserva..."
+    },
+    en: {
+      title: "AI Agent · Patio Casa Blanca",
+      fab: "AI Agent",
+      welcome: "Hi! I'm the Patio Casa Blanca AI Agent 🍷\nI can answer questions about opening hours, Happy Hour, the menu and location, and set up your booking.\n\nTry typing, for example:\n\"Table for 4 Friday 9pm\"",
+      chips: { reservar: "Book a table", horarios: "Hours & Happy Hour", carta: "View Menu", grupos: "Birthdays / Groups", ubicacion: "Where are you?" },
+      chipText: { reservar: "I want to book a table", horarios: "What are your hours and Happy Hour?", carta: "I want to see the menu", grupos: "I want to celebrate a birthday or book for a group", ubicacion: "Where are you?" },
+      hours: "Patio Casa Blanca opening hours:\n• Tuesday to Thursday: 4:30 PM – 1:00 AM\n• Friday and Saturday: 12:00 PM – 4:00 AM\n• Sunday: 2:00 PM – 12:00 AM\n• Monday: closed\n\n🥂 Happy Hour: Tuesday to Thursday all day; Friday and Saturday from 12:00 PM to 9:30 PM.",
+      loc: "We are at Av. Valparaíso 88, Viña del Mar, right across from Club San Pedro and steps from downtown Viña.",
+      maps: "Get directions (Google Maps)",
+      carta: "Our menu features the House Sangria, signature cocktails, beers, sharing boards and bites. You can see the full official menu with all current prices here:",
+      cartaBtn: "View Official Menu (PDF)",
+      groups: "With pleasure! Bookings, birthdays and groups are arranged quickly right here and confirmed via WhatsApp at +56 9 9860 4030.\nFor tables in the Patio, Terrace or Lounge, large groups, decorations or exact availability, the team confirms directly when they receive your WhatsApp.\n\nTell me: what's the name, which day, what time and how many guests?",
+      unconfirmed: "The Patio Casa Blanca team confirms that detail directly via WhatsApp at +56 9 9860 4030. I can prepare the message for you if you like.",
+      askTeam: "Ask the team on WhatsApp",
+      fallback: "I can help with opening hours, Happy Hour, the menu, directions, birthdays and groups, or set up your booking. For example: \"Table for 4 Friday 9pm\".",
+      startReserve: "Great, let's set up your booking! ",
+      ask: { name: "What name should the booking be under?", guests: "How many guests?", day: "Which day would you like to come?", time: "What time?", zone: "Which area do you prefer?" },
+      gotIt: "Got it",
+      zones: { patio: "Patio interior con guirnaldas", terraza: "Terraza", salon: "Salón interior / Barra", lounge: "Salón Lounge", any: "Sin preferencia" },
+      zoneChips: { patio: "Patio", terraza: "Terrace", salon: "Lounge / Bar", lounge: "Upstairs Lounge", any: "No preference" },
+      zoneShow: { patio: "Patio", terraza: "Terrace", salon: "Indoor lounge / Bar", lounge: "Upstairs Lounge", any: "No preference" },
+      days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      today: "today", tomorrow: "tomorrow",
+      monday: "Heads up: Patio Casa Blanca is closed on Mondays. Would another day work?",
+      summaryTitle: "Here is your booking summary:",
+      labels: { name: "Name", day: "Day", time: "Time", guests: "Guests", zone: "Area", occasion: "Occasion" },
+      pending: "It stays pending confirmation by the team.",
+      sendWa: "Send booking via WhatsApp (+56 9 9860 4030)",
+      edit: "Change details",
+      copy: "Copy message",
+      copied: "Copied!",
+      waNote: "The message to the venue is written in Spanish:",
+      occasions: { cumpleanos: "Birthday", grupo: "Group / celebration", after: "After office", aniversario: "Anniversary" },
+      placeholder: "Ask a question or type your booking details..."
+    },
+    pt: {
+      title: "Agente IA · Patio Casa Blanca",
+      fab: "Agente IA",
+      welcome: "Olá! Sou o Agente IA do Patio Casa Blanca 🍷\nPosso responder sobre horários, Happy Hour, cardápio e localização, e montar sua reserva.\n\nExperimente escrever, por exemplo:\n\"Quero reservar para 5 sexta às 20h\"",
+      chips: { reservar: "Reservar mesa", horarios: "Horários e Happy Hour", carta: "Ver Cardápio", grupos: "Aniversários / Grupos", ubicacion: "Onde fica?" },
+      chipText: { reservar: "Quero reservar uma mesa", horarios: "Quais são os horários e o Happy Hour?", carta: "Quero ver o cardápio", grupos: "Quero comemorar um aniversário ou reservar para um grupo", ubicacion: "Onde fica?" },
+      hours: "Horários do Patio Casa Blanca:\n• Terça a quinta: 16:30 – 01:00\n• Sexta e sábado: 12:00 – 04:00\n• Domingo: 14:00 – 00:00\n• Segunda: fechado\n\n🥂 Happy Hour: terça a quinta o dia todo; sexta e sábado das 12:00 às 21:30.",
+      loc: "Estamos na Av. Valparaíso 88, Viña del Mar, bem em frente ao Club San Pedro e a passos do centro de Viña.",
+      maps: "Como chegar (Google Maps)",
+      carta: "No nosso cardápio você encontra a Sangria da Casa, coquetelaria autoral, cervejas, tábuas e petiscos para compartilhar. Veja o cardápio oficial completo com todos os preços vigentes aqui:",
+      cartaBtn: "Ver Cardápio Oficial (PDF)",
+      groups: "Com prazer! Reservas, aniversários e grupos são combinados rapidamente aqui mesmo e confirmados pelo WhatsApp +56 9 9860 4030.\nPara mesas no Pátio, Terraço ou Salão, grupos grandes, decoração ou disponibilidade exata, a equipe confirma direto ao receber seu WhatsApp.\n\nMe conte: em nome de quem, que dia, que horas e para quantas pessoas?",
+      unconfirmed: "Esse detalhe é confirmado diretamente pela equipe do Patio Casa Blanca pelo WhatsApp +56 9 9860 4030. Se quiser, preparo a mensagem.",
+      askTeam: "Perguntar à equipe pelo WhatsApp",
+      fallback: "Posso ajudar com horários, Happy Hour, cardápio, como chegar, aniversários e grupos, ou montar sua reserva. Por exemplo: \"Quero reservar para 5 sexta às 20h\".",
+      startReserve: "Perfeito, vamos montar sua reserva! ",
+      ask: { name: "Em nome de quem fica a reserva?", guests: "Para quantas pessoas?", day: "Que dia você gostaria de vir?", time: "Que horas?", zone: "Qual ambiente você prefere?" },
+      gotIt: "Anotado",
+      zones: { patio: "Patio interior con guirnaldas", terraza: "Terraza", salon: "Salón interior / Barra", lounge: "Salón Lounge", any: "Sin preferencia" },
+      zoneChips: { patio: "Pátio", terraza: "Terraço", salon: "Salão / Bar", lounge: "Lounge", any: "Sem preferência" },
+      zoneShow: { patio: "Pátio", terraza: "Terraço", salon: "Salão interno / Bar", lounge: "Salão Lounge", any: "Sem preferência" },
+      days: ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"],
+      today: "hoje", tomorrow: "amanhã",
+      monday: "Atenção: às segundas o Patio Casa Blanca está fechado. Outro dia funciona para você?",
+      summaryTitle: "Este é o resumo da sua reserva:",
+      labels: { name: "Nome", day: "Dia", time: "Hora", guests: "Pessoas", zone: "Ambiente", occasion: "Ocasião" },
+      pending: "Fica pendente de confirmação pela equipe.",
+      sendWa: "Enviar reserva pelo WhatsApp (+56 9 9860 4030)",
+      edit: "Alterar dados",
+      copy: "Copiar mensagem",
+      copied: "Copiado!",
+      waNote: "A mensagem para o local vai em espanhol:",
+      occasions: { cumpleanos: "Aniversário", grupo: "Grupo / comemoração", after: "After office", aniversario: "Aniversário de casamento" },
+      placeholder: "Escreva sua pergunta ou os dados da reserva..."
+    }
+  };
+
   const chatMessages = document.getElementById("chatMessages");
   const chatInput = document.getElementById("chatInput");
   const chatSendBtn = document.getElementById("chatSendBtn");
-  const reserveForm = document.getElementById("reserveForm");
+  const chatQuick = document.getElementById("chatQuick");
+  const chatPanel = document.getElementById("chatPanel");
 
-  const resDateEl = document.getElementById("resDate");
-  if (resDateEl && !resDateEl.value) {
-    resDateEl.value = new Date().toISOString().slice(0, 10);
+  let agentLang = lang;          // idioma de conversación del agente
+  let booking = null;            // datos de la reserva en curso
+  let expecting = null;          // campo que se está preguntando
+  let history = [];              // para re-render al cambiar idioma
+  const ta = () => A[agentLang] || A.es;
+
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+  function detectLang(text) {
+    const s = " " + norm(text) + " ";
+    const en = (s.match(/\b(do|does|you|your|can|could|is|are|accept|the|table|for|people|friday|saturday|sunday|thursday|tuesday|wednesday|monday|tomorrow|today|book|booking|reserve|reservation|please|what|where|when|hours|birthday|pm|hi|hello|want|would|menu|night|at)\b/g) || []).length;
+    const pt = (s.match(/\b(quero|voce|voces|nos|pessoas|sexta|terca|amanha|hoje|ola|obrigad[oa]|onde|cardapio|reserva para|as \d|horario|qual|quais|aniversario de|mesa para \d+ pessoas|uma|gostaria)\b/g) || []).length
+      + (/[ãõ]/.test(text.toLowerCase()) ? 1 : 0);
+    const es = (s.match(/\b(tienen|aceptan|hay|quiero|personas|sabado|manana|hoy|hola|donde|carta|cumpleanos|gracias|quisiera|mesa|hora|horario|el|la|para|a las)\b/g) || []).length;
+    if (en > pt && en > es) return "en";
+    if (pt > en && pt > es) return "pt";
+    if (es > 0) return "es";
+    return null;
   }
 
-  function appendMsg(role, text, extraHtml) {
+  // ---------- extracción de datos ----------
+  const DAY_WORDS = [
+    [0, /\b(domingo|sunday)\b/],
+    [1, /\b(lunes|monday|segunda)\b/],
+    [2, /\b(martes|tuesday|terca)\b/],
+    [3, /\b(miercoles|wednesday|quarta)\b/],
+    [4, /\b(jueves|thursday|quinta)\b/],
+    [5, /\b(viernes|friday|sexta)\b/],
+    [6, /\b(sabado|saturday)\b/]
+  ];
+  const NUMW = { un: 1, uno: 1, una: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, doce: 12,
+    one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12,
+    um: 1, duas: 2, dois: 2, quatro: 4, sete: 7, oito: 8, nove: 9, dez: 10 };
+
+  function fmtDate(d) {
+    const dd = String(d.getDate()).padStart(2, "0");
+    const mm = String(d.getMonth() + 1).padStart(2, "0");
+    return { iso: d.getFullYear() + "-" + mm + "-" + dd, label: dd + "/" + mm + "/" + d.getFullYear(), dow: d.getDay() };
+  }
+
+  function extract(text) {
+    let s = " " + norm(text) + " ";
+    const out = {};
+
+    // hora
+    let m;
+    if ((m = s.match(/\b(\d{1,2})[:.](\d{2})\s*(am|pm|hrs?|hs|h)?\b/))) {
+      let h = +m[1]; const mi = +m[2];
+      if (m[3] === "pm" && h < 12) h += 12;
+      if (m[3] === "am" && h === 12) h = 0;
+      if (!m[3] && h >= 1 && h <= 6) h += 12;
+      out.time = String(h).padStart(2, "0") + ":" + String(mi).padStart(2, "0");
+      s = s.replace(m[0], " ");
+    } else if ((m = s.match(/\b(\d{1,2})\s*(am|pm)\b/))) {
+      let h = +m[1];
+      if (m[2] === "pm" && h < 12) h += 12;
+      if (m[2] === "am" && h === 12) h = 0;
+      out.time = String(h).padStart(2, "0") + ":00";
+      s = s.replace(m[0], " ");
+    } else if ((m = s.match(/\b(\d{1,2})\s*(?:h|hs|hrs)\b/))) {
+      let h = +m[1];
+      if (h >= 1 && h <= 6) h += 12;
+      out.time = String(h).padStart(2, "0") + ":00";
+      s = s.replace(m[0], " ");
+    } else if ((m = s.match(/(?:\ba las|\ba la|\bas|\bat|\bpor volta das|\btipo)\s+(\d{1,2})\b(?:\s*(?:de la|da)\s*(tarde|noche|noite|manana|manha))?/))) {
+      let h = +m[1];
+      const per = m[2] || "";
+      if ((per === "tarde" || per === "noche" || per === "noite") && h < 12) h += 12;
+      else if (!per && h >= 1 && h <= 11 && !(booking && expecting === "guests")) {
+        if (h <= 6 || h >= 7) h = h < 12 && h <= 11 ? h + 12 : h; // horario nocturno del bar
+      }
+      if (h >= 24) h -= 24;
+      out.time = String(h).padStart(2, "0") + ":00";
+      s = s.replace(m[0], " ");
+    } else if (/\b(mediodia|noon|meio-dia|meio dia)\b/.test(s)) {
+      out.time = "12:00";
+    }
+
+    // personas
+    if ((m = s.match(/\b(\d{1,3})\s*(?:personas?|people|persons?|pessoas?|pax|invitados|adultos|adults|amigos|friends)\b/))) {
+      out.guests = +m[1]; s = s.replace(m[0], " ");
+    } else if ((m = s.match(/\b(?:para|for|somos|seremos|we are|mesa para|table for|grupo de|group of)\s+(\d{1,3})\b/))) {
+      out.guests = +m[1]; s = s.replace(m[0], " ");
+    } else if ((m = s.match(/\b(un|uno|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|one|two|three|four|five|six|seven|eight|nine|ten|twelve|um|duas|dois|quatro|sete|oito|nove|dez)\s+(?:personas?|people|persons?|pessoas?|amigos|friends)\b/))) {
+      out.guests = NUMW[m[1]]; s = s.replace(m[0], " ");
+    } else if ((m = s.match(/\b(?:para|for|somos|table for)\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nine|two|three|four|five|six|seven|eight|ten|duas|quatro)\b/))) {
+      out.guests = NUMW[m[1]]; s = s.replace(m[0], " ");
+    }
+
+    // fecha explícita
+    if ((m = s.match(/\b(\d{1,2})[\/\-](\d{1,2})(?:[\/\-](\d{2,4}))?\b/))) {
+      const dd = +m[1], mm = +m[2];
+      let yy = m[3] ? +m[3] : new Date().getFullYear();
+      if (yy < 100) yy += 2000;
+      const d = new Date(yy, mm - 1, dd);
+      if (d.getMonth() === mm - 1 && dd >= 1 && dd <= 31) { out.date = fmtDate(d); s = s.replace(m[0], " "); }
+    }
+    // día relativo / nombre del día
+    if (!out.date) {
+      if (/\b(pasado manana|day after tomorrow|depois de amanha)\b/.test(s)) {
+        const d = new Date(); d.setDate(d.getDate() + 2); out.date = fmtDate(d); out.rel = 2;
+      } else if (/\b(manana|tomorrow|amanha)\b/.test(s) && !/\b(de la manana|por la manana|in the morning)\b/.test(s)) {
+        const d = new Date(); d.setDate(d.getDate() + 1); out.date = fmtDate(d); out.rel = 1;
+      } else if (/\b(hoy|today|hoje|esta noche|tonight|hoje a noite)\b/.test(s)) {
+        out.date = fmtDate(new Date()); out.rel = 0;
+      } else {
+        for (const [dow, re] of DAY_WORDS) {
+          if (re.test(s)) {
+            const d = new Date();
+            let diff = (dow - d.getDay() + 7) % 7;
+            d.setDate(d.getDate() + diff);
+            out.date = fmtDate(d); out.dow = dow;
+            break;
+          }
+        }
+      }
+    }
+
+    // zona
+    if (/\b(lounge)\b/.test(s)) out.zone = "lounge";
+    else if (/\b(terraza|terrace|terraco)\b/.test(s)) out.zone = "terraza";
+    else if (/\b(salon|interior|adentro|inside|indoors|barra|bar area)\b/.test(s)) out.zone = "salon";
+    else if (/\b(patio|patio interior)\b/.test(s) && !/\bpatio casa blanca\b/.test(s.replace(/patio casa blanca/g, ""))) out.zone = "patio";
+    else if (/\bpatio\b/.test(s.replace(/patio casa blanca/g, ""))) out.zone = "patio";
+    if (/\b(sin preferencia|cualquiera|cualquier|no preference|any|whatever|sem preferencia|tanto faz|indiferente)\b/.test(s)) out.zone = "any";
+
+    // ocasión
+    if (/\b(cumpleanos|cumple|birthday|bday|aniversario)\b/.test(s)) out.occasion = "cumpleanos";
+    else if (/\b(after office|afteroffice|after)\b/.test(s)) out.occasion = "after";
+    else if (/\b(aniversario de bodas|anniversary|bodas)\b/.test(s)) out.occasion = "aniversario";
+    else if (/\b(celebracion|celebracion|celebration|festejo|despedida|grupo|group)\b/.test(s)) out.occasion = "grupo";
+
+    // nombre
+    const nm = text.match(/(?:me llamo|mi nombre es|a nombre de|nombre:|soy|my name is|name is|name:|i am|i'm|this is|meu nome e|meu nome é|me chamo|em nome de|nome:)\s+([A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)?)/i);
+    if (nm) {
+      const cand = nm[1].trim();
+      if (!/^(el|la|de|para|un|una|the|a)$/i.test(cand)) out.name = cand.replace(/\b\w/g, (c) => c.toUpperCase());
+    }
+    return out;
+  }
+
+  function dayLabelFor(b, L) {
+    if (!b.date) return "";
+    const dname = A.es.days[b.date.dow];
+    const cap = dname.charAt(0).toUpperCase() + dname.slice(1);
+    return cap + " " + b.date.label;
+  }
+
+  function showDay(b, T) {
+    if (!b.date) return "";
+    const dname = T.days[b.date.dow];
+    return dname.charAt(0).toUpperCase() + dname.slice(1) + " " + b.date.label;
+  }
+
+  function zoneShow(key, T) {
+    if (!key) return "";
+    return (T.zoneShow && T.zoneShow[key]) || T.zones[key];
+  }
+
+  // ---------- render ----------
+  function scrollChat() { if (chatMessages) chatMessages.scrollTop = chatMessages.scrollHeight; }
+
+  function addBubble(role, text, html, save = true) {
     if (!chatMessages) return;
     const div = document.createElement("div");
     div.className = "msg " + role;
     div.textContent = text;
-    if (extraHtml) {
+    if (html) {
       const box = document.createElement("div");
-      box.innerHTML = extraHtml;
+      box.innerHTML = html;
       div.appendChild(box);
     }
     chatMessages.appendChild(div);
-    chatMessages.scrollTop = chatMessages.scrollHeight;
+    if (save) history.push({ role, text, html });
+    scrollChat();
+    bindDynamic(div);
+  }
+
+  function linkBtn(href, label, cls) {
+    return '<a href="' + href + '" target="_blank" rel="noopener noreferrer" class="msg-btn ' + (cls || "") + '">' + escapeHtml(label) + "</a>";
+  }
+
+  function quickReplies(items) {
+    return '<div class="msg-actions">' + items.map((it) => '<button type="button" class="msg-btn sec agent-qr" data-send="' + escapeHtml(it.send) + '">' + escapeHtml(it.label) + "</button>").join("") + "</div>";
+  }
+
+  function bindDynamic(scope) {
+    scope.querySelectorAll(".agent-qr").forEach((b) => {
+      b.addEventListener("click", () => handleUser(b.dataset.send, b.textContent));
+    });
+    scope.querySelectorAll(".copy-res-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.msg || "").catch(() => {});
+        b.textContent = ta().copied;
+      });
+    });
+    scope.querySelectorAll(".agent-edit").forEach((b) => {
+      b.addEventListener("click", () => {
+        booking = newBooking();
+        expecting = "name";
+        addBubble("bot", ta().ask.name);
+        chatInput && chatInput.focus();
+      });
+    });
+  }
+
+  function renderChips() {
+    if (!chatQuick) return;
+    const T = ta();
+    chatQuick.innerHTML = ["reservar", "horarios", "carta", "grupos", "ubicacion"]
+      .map((k) => '<button type="button" class="q-chip" data-q="' + k + '">' + escapeHtml(T.chips[k]) + "</button>").join("");
+    chatQuick.querySelectorAll(".q-chip").forEach((chip) => {
+      chip.addEventListener("click", () => handleUser(T.chipText[chip.dataset.q], T.chips[chip.dataset.q]));
+    });
+  }
+
+  function refreshAgentChrome() {
+    const T = ta();
+    document.querySelectorAll("[data-agent-title]").forEach((el) => (el.textContent = T.title));
+    document.querySelectorAll("[data-agent-fab]").forEach((el) => (el.textContent = T.fab));
+    if (chatInput) chatInput.placeholder = T.placeholder;
+    renderChips();
   }
 
   function resetWelcomeMsg() {
     if (!chatMessages) return;
+    agentLang = lang;
     chatMessages.innerHTML = "";
-    appendMsg("bot", t("welcome"));
-  }
-  resetWelcomeMsg();
-
-  function detectReply(input) {
-    const s = input.toLowerCase();
-    if (/(horar|hour|open|abier|abre|fech|happy|hh)/.test(s)) return t("ansHours");
-    if (/(ubic|donde|where|onde|direc|address|mapa|san pedro)/.test(s)) return t("ansLoc");
-    if (/(trago|sangr|drink|recom|autor|carta|menu|chorr|comid|food)/.test(s)) return t("ansRecs");
-    if (/(reserv|book|mesa|table|cumple|birthday|anivers)/.test(s)) return t("ansReserve");
-    return t("ansFallback");
+    history = [];
+    booking = null;
+    expecting = null;
+    refreshAgentChrome();
+    addBubble("bot", ta().welcome);
   }
 
-  function handleUserQuery(text) {
-    const clean = text.trim();
+  function newBooking() {
+    return { name: null, guests: null, date: null, time: null, zone: null, occasion: null, active: true };
+  }
+
+  // ---------- intenciones ----------
+  function intent(text) {
+    const s = norm(text);
+    if (/(mascota|perro|pet friendly|pet-friendly|\bpets?\b|cachorro|estacionamiento|estacionar|parking|\bpago\b|pagar|medios de pago|tarjeta|efectivo|payment|\bcash\b|\bcard\b|cartao|pagamento)/.test(s)) return "unconfirmed";
+    if (/(cumple|birthday|bday|aniversario|grupo|group|celebrac|anticipo|deposit|disponibilidad|availability|disponibilidade|evento)/.test(s)) return "groups";
+    if (/(happy|hh|horario|hora abren|abren|cierran|hours|opening|open|fechad|abre|fecha|funcionan)/.test(s)) return "hours";
+    if (/(donde|ubic|where|onde|direccion|address|endereco|llegar|directions|mapa|map\b|san pedro)/.test(s)) return "loc";
+    if (/(carta|menu|cardapio|trago|drink|coctel|cocktail|precio|price|preco|cuanto|sangr|comida|food|cerveza|beer|tabla|picoteo|comer|eat)/.test(s)) return "carta";
+    if (/(reserv|book|mesa|table|booking)/.test(s)) return "reserve";
+    return null;
+  }
+
+  function answerFaq(kind) {
+    const T = ta();
+    if (kind === "hours") return addBubble("bot", T.hours);
+    if (kind === "loc") return addBubble("bot", T.loc, '<div class="msg-actions">' + linkBtn("https://www.google.com/maps/search/?api=1&query=-33.023714,-71.561669", T.maps, "sec") + "</div>");
+    if (kind === "carta") return addBubble("bot", T.carta, '<div class="msg-actions">' + linkBtn(DRIVE_CARTA, T.cartaBtn) + "</div>");
+    if (kind === "unconfirmed") return addBubble("bot", T.unconfirmed, '<div class="msg-actions">' + linkBtn(waLink("Hola Patio Casa Blanca, quisiera hacer una consulta."), T.askTeam, "sec") + "</div>");
+    if (kind === "groups") {
+      if (!booking) booking = newBooking();
+      // la ocasión solo se registra si el cliente la menciona
+      return addBubble("bot", T.groups);
+    }
+  }
+
+  // ---------- flujo de reserva ----------
+  function mergeData(data) {
+    if (!booking) booking = newBooking();
+    ["name", "guests", "date", "time", "zone", "occasion"].forEach((k) => {
+      if (data[k] !== undefined && data[k] !== null) booking[k] = data[k];
+    });
+  }
+
+  function missingField(b) {
+    if (!b.name) return "name";
+    if (!b.guests) return "guests";
+    if (!b.date) return "day";
+    if (!b.time) return "time";
+    if (!b.zone) return "zone";
+    return null;
+  }
+
+  function buildSpanishMessage(b) {
+    const lines = [
+      "🍷 RESERVA – Patio Casa Blanca",
+      "━━━━━━━━━━━━━━",
+      "🙋 Nombre: " + b.name,
+      "📅 Día: " + dayLabelFor(b),
+      "🕘 Hora: " + b.time,
+      "👥 Personas: " + b.guests,
+      "📍 Ambiente preferido: " + A.es.zones[b.zone || "any"]
+    ];
+    if (b.occasion) lines.push("🎉 Ocasión: " + A.es.occasions[b.occasion]);
+    lines.push("━━━━━━━━━━━━━━", "⏳ Estado: PENDIENTE DE CONFIRMACIÓN", "📍 Av. Valparaíso 88, Viña del Mar", "📲 Origen: Agente IA (web)", "Por favor confirmar disponibilidad 🙏");
+    return lines.join("\n");
+  }
+
+  function showSummary() {
+    const T = ta();
+    const b = booking;
+    const rows = [
+      T.labels.name + ": " + b.name,
+      T.labels.day + ": " + showDay(b, T),
+      T.labels.time + ": " + b.time,
+      T.labels.guests + ": " + b.guests,
+      T.labels.zone + ": " + zoneShow(b.zone || "any", T)
+    ];
+    if (b.occasion) rows.push(T.labels.occasion + ": " + T.occasions[b.occasion]);
+    const msg = buildSpanishMessage(b);
+    const html = '<div class="msg-actions agent-final">'
+      + '<a href="' + waLink(msg) + '" target="_blank" rel="noopener noreferrer" class="msg-btn agent-wa" data-wa-final="1">📲 ' + escapeHtml(T.sendWa) + "</a>"
+      + '<button type="button" class="msg-btn sec copy-res-btn" data-msg="' + escapeHtml(msg) + '">' + escapeHtml(T.copy) + "</button>"
+      + '<button type="button" class="msg-btn sec agent-edit">' + escapeHtml(T.edit) + "</button>"
+      + "</div>";
+    const note = agentLang === "es" ? "" : "\n\n" + T.waNote + "\n" + msg;
+    addBubble("bot", T.summaryTitle + "\n• " + rows.join("\n• ") + "\n\n⏳ " + T.pending + note, html);
+    booking = null;
+    expecting = null;
+  }
+
+  function askNext(prefix) {
+    const T = ta();
+    const miss = missingField(booking);
+    if (!miss) { expecting = null; return showSummary(); }
+    expecting = miss;
+    let html = "";
+    if (miss === "zone") {
+      html = quickReplies(["patio", "terraza", "salon", "lounge", "any"].map((k) => ({ label: T.zoneChips[k], send: T.zoneChips[k] })));
+    }
+    addBubble("bot", (prefix ? prefix + " " : "") + T.ask[miss], html);
+  }
+
+  function summaryOfNew(data, T) {
+    const parts = [];
+    if (data.name) parts.push(T.labels.name + ": " + data.name);
+    if (data.guests) parts.push(T.labels.guests + ": " + data.guests);
+    if (data.date) parts.push(T.labels.day + ": " + showDay({ date: data.date }, T));
+    if (data.time) parts.push(T.labels.time + ": " + data.time);
+    if (data.zone) parts.push(T.labels.zone + ": " + zoneShow(data.zone, T));
+    return parts.length ? T.gotIt + " → " + parts.join(" · ") + "." : "";
+  }
+
+  function handleUser(text, displayText) {
+    const clean = (text || "").trim();
     if (!clean) return;
-    appendMsg("user", clean);
-    setTimeout(() => appendMsg("bot", detectReply(clean)), 180);
+    addBubble("user", (displayText || clean).trim());
+
+    const dl = detectLang(clean);
+    if (dl) { agentLang = dl; refreshAgentChrome(); }
+    const T = ta();
+    const data = extract(clean);
+    const kind = intent(clean);
+    const hasData = ["name", "guests", "date", "time", "zone"].some((k) => data[k] !== undefined);
+
+    // Si estamos esperando el nombre y no se detectó nada más, tomar el texto como nombre
+    if (booking && expecting === "name" && !data.name && !hasData && !kind) {
+      const words = clean.replace(/[^\p{L}\s'-]/gu, "").trim().split(/\s+/);
+      if (words.length >= 1 && words.length <= 4) data.name = words.join(" ").replace(/\b\w/g, (c) => c.toUpperCase());
+    }
+    // Esperando personas: un número suelto
+    if (booking && expecting === "guests" && !data.guests) {
+      const n = norm(clean).match(/^\s*(\d{1,3})\s*$/);
+      if (n) data.guests = +n[1];
+      else { const w = NUMW[norm(clean).trim()]; if (w) data.guests = w; }
+    }
+    // Esperando hora: número suelto
+    if (booking && expecting === "time" && !data.time) {
+      const n = norm(clean).match(/^\s*(\d{1,2})\s*$/);
+      if (n) { let h = +n[1]; if (h <= 11) h += 12; data.time = String(h).padStart(2, "0") + ":00"; }
+    }
+    // Esperando día: número suelto no aplica
+
+    const dataNow = ["name", "guests", "date", "time", "zone"].some((k) => data[k] !== undefined);
+
+    if (booking && booking.active) {
+      mergeData(data);
+      if (!dataNow && kind && kind !== "reserve") { answerFaq(kind); askNext(""); return; }
+      if (booking.date && booking.date.dow === 1) { booking.date = null; expecting = "day"; addBubble("bot", T.monday); return; }
+      askNext(dataNow ? summaryOfNew(data, T) : "");
+      return;
+    }
+
+    if (kind === "reserve" || (dataNow && (data.guests || data.date || data.time) && kind !== "hours")) {
+      booking = newBooking();
+      mergeData(data);
+      if (booking.date && booking.date.dow === 1) { booking.date = null; addBubble("bot", T.startReserve + T.monday); expecting = "day"; return; }
+      askNext((T.startReserve + summaryOfNew(data, T)).trim());
+      return;
+    }
+
+    if (kind) {
+      if (data.occasion && kind !== "groups") { /* nada */ }
+      answerFaq(kind);
+      if (kind === "groups" && dataNow) { mergeData(data); askNext(summaryOfNew(data, T)); }
+      return;
+    }
+    addBubble("bot", T.fallback);
   }
 
-  document.querySelectorAll(".q-chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const q = chip.dataset.q;
-      appendMsg("user", chip.textContent);
-      const map = {
-        reservar: t("ansReserve"),
-        horarios: t("ansHours"),
-        recomendados: t("ansRecs"),
-        ubicacion: t("ansLoc")
-      };
-      setTimeout(() => appendMsg("bot", map[q] || t("ansFallback")), 160);
+  // ---------- eventos ----------
+  if (chatSendBtn && chatInput) {
+    const send = () => { handleUser(chatInput.value); chatInput.value = ""; };
+    chatSendBtn.addEventListener("click", send);
+    chatInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") { e.preventDefault(); send(); }
+    });
+  }
+
+  // Botón flotante + overlay
+  const fab = document.getElementById("agentFab");
+  const overlay = document.getElementById("agentOverlay");
+  const slot = document.getElementById("chatSlot");
+  const closeBtn = document.getElementById("agentClose");
+
+  function openAgent() {
+    if (!overlay || !chatPanel) return;
+    overlay.appendChild(chatPanel);
+    overlay.classList.add("open");
+    overlay.setAttribute("aria-hidden", "false");
+    document.body.classList.add("agent-open");
+    scrollChat();
+    setTimeout(() => chatInput && chatInput.focus({ preventScroll: true }), 150);
+  }
+  function closeAgent() {
+    if (!overlay || !chatPanel || !slot) return;
+    slot.appendChild(chatPanel);
+    overlay.classList.remove("open");
+    overlay.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("agent-open");
+  }
+  if (fab) fab.addEventListener("click", openAgent);
+  if (closeBtn) closeBtn.addEventListener("click", closeAgent);
+  if (overlay) overlay.addEventListener("click", (e) => { if (e.target === overlay) closeAgent(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && overlay && overlay.classList.contains("open")) closeAgent(); });
+
+  // Acceso directo desde «Reservar» (menú, hero, footer)
+  document.querySelectorAll('a[href="#reservar"]').forEach((a) => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      const drawer = document.getElementById("mobileDrawer");
+      if (drawer) drawer.classList.remove("open");
+      if (window.matchMedia("(max-width: 980px)").matches) { openAgent(); }
+      else {
+        const sec = document.getElementById("reservar");
+        if (sec) sec.scrollIntoView({ behavior: "smooth" });
+        setTimeout(() => chatInput && chatInput.focus({ preventScroll: true }), 600);
+      }
     });
   });
 
-  if (chatSendBtn && chatInput) {
-    const send = () => {
-      handleUserQuery(chatInput.value);
-      chatInput.value = "";
-    };
-    chatSendBtn.addEventListener("click", send);
-    chatInput.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        send();
-      }
-    });
-  }
-
-  if (reserveForm) {
-    reserveForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("resName").value.trim() || "Cliente";
-      const guests = document.getElementById("resGuests").value || "2";
-      const date = document.getElementById("resDate").value || "por confirmar";
-      const time = document.getElementById("resTime").value || "20:30";
-      const zone = document.getElementById("resZone").value;
-      const note = document.getElementById("resNote").value.trim();
-
-      const lines = [
-        "Hola Patio Casa Blanca, quiero solicitar una reserva:",
-        "• Nombre: " + name,
-        "• Fecha: " + date,
-        "• Hora: " + time,
-        "• Personas: " + guests,
-        "• Ambiente preferido: " + zone
-      ];
-      if (note) lines.push("• Ocasión / Nota: " + note);
-      lines.push("¡Muchas gracias!");
-      const spanishMsg = lines.join("\n");
-
-      const waUrl = "https://wa.me/56998604030?text=" + encodeURIComponent(spanishMsg);
-      const actionsHtml = "<div class=\"msg-actions\"><a href=\"" + waUrl + "\" target=\"_blank\" rel=\"noopener\" class=\"msg-btn\">" + escapeHtml(t("btnWa")) + "</a><a href=\"https://www.instagram.com/patiocasablancabarcl/\" target=\"_blank\" rel=\"noopener\" class=\"msg-btn sec\">" + escapeHtml(t("btnIg")) + "</a><button type=\"button\" class=\"msg-btn sec copy-res-btn\">" + escapeHtml(t("btnCopy")) + "</button></div>";
-
-      appendMsg("user", name + " · " + guests + "p · " + date + " " + time);
-      appendMsg("bot", t("resReady") + "\n\n" + spanishMsg, actionsHtml);
-
-      const copyBtns = chatMessages.querySelectorAll(".copy-res-btn");
-      const copyBtn = copyBtns[copyBtns.length - 1];
-      if (copyBtn) {
-        copyBtn.addEventListener("click", () => {
-          if (navigator.clipboard) navigator.clipboard.writeText(spanishMsg).catch(() => {});
-          copyBtn.textContent = t("copied");
-        });
-      }
-    });
-  }
+  resetWelcomeMsg();
 })();

@@ -221,14 +221,13 @@
           <div class="contact-strip">
             <div>
               <span class="meta-label">WhatsApp Reservas</span>
-              <a href="https://wa.me/56998604030" target="_blank" rel="noopener" class="meta-val">+56 9 9860 4030</a>
+              <a href="https://api.whatsapp.com/send?phone=56998604030" target="_blank" rel="noopener" class="meta-val">+56 9 9860 4030</a>
             </div>
             <div>
               <span class="meta-label">Instagram</span>
               <a href="https://www.instagram.com/patiocasablancabarcl/" target="_blank" rel="noopener" class="meta-val">@patiocasablancabarcl</a>
             </div>
-          </div>
-        </div>
+        </div></div>
       </div>
     </div>
   </section>
@@ -241,7 +240,7 @@
           <span class="eyebrow" data-i18n="res.eyebrow">Reservas &amp; Celebraciones</span>
           <h2 class="section-title"><span data-i18n="res.title1">Asegura tu mesa</span> <span class="serif-italic" data-i18n="res.title2">en el patio</span></h2>
           <p class="section-sub" data-i18n="res.sub">
-            Conversa con nuestro asistente en español, inglés o portugués. Te ayuda con horarios, recomendados y arma tu mensaje de reserva en español listo para enviar al local.
+            Conversa con nuestro Agente IA en español, inglés o portugués. Te ayuda con horarios, recomendados y arma tu mensaje de reserva en español listo para enviar al local.
           </p>
           <div class="reserve-highlights">
             <div class="rh-item">
@@ -256,13 +255,13 @@
         </div>
 
         <!-- Asistente Interactivo de Reservas -->
-        <div class="chat-panel" id="chatPanel">
+        <div id="chatSlot"><div class="chat-panel" id="chatPanel">
           <div class="chat-header">
             <div class="chat-avatar">
               <img src="img/logo.png" alt="Patio Casa Blanca" />
             </div>
             <div>
-              <div class="chat-title" data-i18n="chat.title">Asistente Patio Casa Blanca</div>
+              <div class="chat-title" data-agent-title>Agente IA · Patio Casa Blanca</div>
               <div class="chat-status"><span class="online-dot"></span> <span data-i18n="chat.status">Responde en ES · EN · PT</span></div>
             </div>
           </div>
@@ -276,51 +275,11 @@
             <button type="button" class="q-chip" data-q="ubicacion" data-i18n="chat.qLoc">¿Dónde están?</button>
           </div>
 
-          <!-- Formulario rápido dentro del asistente cuando el usuario quiere reservar -->
-          <form class="reserve-form" id="reserveForm">
-            <div class="form-row">
-              <label>
-                <span data-i18n="form.name">Nombre</span>
-                <input type="text" id="resName" required placeholder="Ej: Camila" data-i18n-placeholder="form.namePh" />
-              </label>
-              <label>
-                <span data-i18n="form.guests">Personas</span>
-                <input type="number" id="resGuests" min="1" max="30" value="4" required />
-              </label>
-            </div>
-            <div class="form-row">
-              <label>
-                <span data-i18n="form.date">Fecha</span>
-                <input type="date" id="resDate" required />
-              </label>
-              <label>
-                <span data-i18n="form.time">Hora</span>
-                <input type="time" id="resTime" value="20:30" required />
-              </label>
-            </div>
-            <div class="form-row">
-              <label>
-                <span data-i18n="form.zone">Ambiente</span>
-                <select id="resZone">
-                  <option value="Patio con guirnaldas" data-i18n="form.zPatio">Patio con guirnaldas</option>
-                  <option value="Terraza exterior" data-i18n="form.zTerrace">Terraza exterior</option>
-                  <option value="Salón interior / Barra" data-i18n="form.zInterior">Salón interior / Barra</option>
-                  <option value="Salón Lounge (2° piso)" data-i18n="form.zLounge">Salón Lounge (2° piso)</option>
-                </select>
-              </label>
-              <label>
-                <span data-i18n="form.note">Ocasión (opcional)</span>
-                <input type="text" id="resNote" placeholder="Cumpleaños, after office..." data-i18n-placeholder="form.notePh" />
-              </label>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Generar mensaje de reserva</button>
-          </form>
-
           <div class="chat-input-bar">
             <input type="text" id="chatInput" placeholder="Escribe tu consulta en español, inglés o portugués..." data-i18n-placeholder="chat.inputPh" aria-label="Mensaje al asistente" />
             <button type="button" id="chatSendBtn" class="chat-send" aria-label="Enviar">→</button>
           </div>
-        </div>
+        </div></div>
       </div>
     </div>
   </section>
@@ -342,9 +301,18 @@
           <a href="#reservar" data-i18n="nav.reserve">Reservar</a>
         </nav>
       </div>
-      </div>
     </div>
   </footer>
+
+  <!-- AGENTE IA: botón flotante + ventana -->
+  <button type="button" class="agent-fab" id="agentFab" aria-label="Abrir Agente IA de reservas">
+    <span class="agent-fab-ico" aria-hidden="true">✦</span>
+    <span data-agent-fab>Agente IA</span>
+    <span class="agent-fab-dot" aria-hidden="true"></span>
+  </button>
+  <div class="agent-overlay" id="agentOverlay" aria-hidden="true" role="dialog" aria-label="Agente IA de reservas">
+    <button type="button" class="agent-close" id="agentClose" aria-label="Cerrar">×</button>
+  </div>
 
   <script src="app.js" defer></script>
 </body>
