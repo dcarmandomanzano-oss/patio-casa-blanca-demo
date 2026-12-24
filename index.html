@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patio Casa Blanca — Carta 3D & Bar en Viña del Mar</title>
+  <meta name="description" content="Patio Casa Blanca en Av. Valparaíso 88, Viña del Mar (frente a San Pedro). Sangría de la casa, coctelería de autor, cocina para compartir y casona nocturna con arcos." />
+  <meta property="og:title" content="Patio Casa Blanca — Bar & Casona Nocturna en Viña del Mar" />
+  <meta property="og:description" content="Tómate un relajo en el patio. Descubre nuestra carta interactiva en 3D: Sangría Patio, coctelería de autor, chorrillanas y reservas." />
+  <meta property="og:image" content="img/hero-poster.jpg" />
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="topbar" id="topbar">
+    <a href="#inicio" class="brand" aria-label="Patio Casa Blanca Inicio">
+      <img src="img/logo.png" alt="Logo Patio Casa Blanca" class="brand-logo" />
+      <span class="brand-text">
+        <span class="brand-name">Patio Casa Blanca</span>
+        <span class="brand-sub">Av. Valparaíso 88 · Viña del Mar</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#carta-3d" data-i18n="nav.menu3d">Carta 3D</a>
+      <a href="#carta-completa" data-i18n="nav.fullMenu">Carta Completa</a>
+      <a href="#la-casona" data-i18n="nav.venue">La Casona</a>
+      <a href="#visitanos" data-i18n="nav.visit">Horarios</a>
+      <a href="#reservar" class="nav-cta" data-i18n="nav.reserve">Reservar</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button type="button" class="lang-btn active" data-lang="es">ES</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="pt">PT</button>
+      </div>
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#carta-3d" data-i18n="nav.menu3d">Carta 3D</a>
+    <a href="#carta-completa" data-i18n="nav.fullMenu">Carta Completa</a>
+    <a href="#la-casona" data-i18n="nav.venue">La Casona</a>
+    <a href="#visitanos" data-i18n="nav.visit">Horarios</a>
+    <a href="#reservar" data-i18n="nav.reserve">Reservar</a>
+  </div>
+
+  <!-- HERO CINEMATOGRÁFICO -->
+  <section class="hero" id="inicio">
+    <div class="hero-media">
+      <video class="hero-video" autoplay muted loop playsinline poster="img/hero-poster.jpg">
+        <source src="video/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        <span data-i18n="hero.eyebrow">Casona Blanca Nocturna · Frente a San Pedro</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="serif-italic" data-i18n="hero.titleLine1">Tómate un relajo</span>
+        <span data-i18n="hero.titleLine2">en el patio.</span>
+      </h1>
+      <p class="hero-lead" data-i18n="hero.lead">
+        Sangría macerada que brilla, coctelería de autor y cocina para compartir bajo arcos blancos y luces cálidas en el corazón de Viña del Mar.
+      </p>
+      <div class="hero-actions">
+        <a href="#carta-3d" class="btn btn-primary" data-i18n="hero.cta3d">Explorar Carta 3D</a>
+        <a href="#reservar" class="btn btn-ghost" data-i18n="hero.ctaReserve">Reservar Mesa</a>
+      </div>
+      <div class="hero-meta">
+        <div>
+          <span class="meta-label" data-i18n="hero.metaWhere">Ubicación</span>
+          <span class="meta-val">Av. Valparaíso 88, Viña del Mar</span>
+        </div>
+        <div>
+          <span class="meta-label" data-i18n="hero.metaHours">Martes a Domingo</span>
+          <span class="meta-val" data-i18n="hero.metaHoursVal">Desde 16:30 · Vie y Sáb hasta 04:00</span>
+        </div>
+        <div>
+          <span class="meta-label">Happy Hour</span>
+          <span class="meta-val" data-i18n="hero.metaHH">Mar–Jue todo el día · Vie–Sáb hasta 21:30</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#carta-3d" class="scroll-cue" aria-label="Deslizar hacia la Carta 3D">
+      <span data-i18n="hero.scrollCue">Desliza para vivir la carta en 3D</span>
+      <span class="scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- EXPERIENCIA 3D SCROLL-ANIMATED (INSPIRADA EN REEL EMBER) -->
+  <section class="menu3d-section" id="carta-3d" aria-label="Carta Interactiva 3D">
+    <div class="menu3d-sticky">
+      <!-- Barra superior de actos -->
+      <div class="menu3d-topbar">
+        <div class="menu3d-kicker">
+          <span class="kicker-num" id="sceneNum">01 / 04</span>
+          <span class="kicker-title" data-i18n="m3d.kicker">Experiencia de Carta 3D</span>
+        </div>
+        <div class="menu3d-tabs" role="tablist" aria-label="Escenas de la carta">
+          <button type="button" class="m3d-tab active" data-scene="0" data-i18n="m3d.tab0">Sangría</button>
+          <button type="button" class="m3d-tab" data-scene="1" data-i18n="m3d.tab1">Autor</button>
+          <button type="button" class="m3d-tab" data-scene="2" data-i18n="m3d.tab2">Cocina</button>
+          <button type="button" class="m3d-tab" data-scene="3" data-i18n="m3d.tab3">La Casona</button>
+        </div>
+      </div>
+
+      <!-- Fondo ambiental que muta por escena -->
+      <div class="menu3d-ambient" id="menu3dAmbient"></div>
+
+      <!-- Escenario principal 2 columnas -->
+      <div class="menu3d-stage">
+        <!-- Columna izquierda: Editorial + Precios Reales -->
+        <div class="menu3d-copy">
+          <div class="scene-copy active" data-copy="0">
+            <span class="scene-tag" data-i18n="s0.tag">Firma de la Casa · Vinos &amp; Sangrías</span>
+            <h2 class="scene-title">Sangría <span class="serif-italic">Patio</span></h2>
+            <p class="scene-desc" data-i18n="s0.desc">
+              Vino tinto macerado con frutilla, pisco, Fireball y syrup simple. Servida bien fría en copa o en jarra para la mesa.
+            </p>
+            <div class="scene-price-row">
+              <div class="price-pill">
+                <span class="p-name">Sangría Patio</span>
+                <span class="p-val">$5.500</span>
+              </div>
+              <div class="price-pill">
+                <span class="p-name" data-i18n="s0.jarra">Jarra de Sangría</span>
+                <span class="p-val">$12.000</span>
+              </div>
+              <div class="price-pill accent">
+                <span class="p-name">Happy Hour 2 × Sangría</span>
+                <span class="p-val">$8.000</span>
+              </div>
+            </div>
+            <div class="scene-actions">
+              <button type="button" class="btn btn-primary jump-cat" data-group="vinos" data-i18n="m3d.seeSection">Ver sección completa</button>
+              <a href="#reservar" class="btn btn-subtle" data-i18n="m3d.bookTable">Reservar mesa</a>
+            </div>
+          </div>
+
+          <div class="scene-copy" data-copy="1">
+            <span class="scene-tag" data-i18n="s1.tag">Barra Nocturna · 9 Creaciones Propias</span>
+            <h2 class="scene-title"><span data-i18n="s1.t1">Coctelería</span> <span class="serif-italic" data-i18n="s1.t2">de Autor</span></h2>
+            <p class="scene-desc" data-i18n="s1.desc">
+              Desde nuestro cremoso Choco Menta con tequila y chocolate hasta Electric Bloom con Ramazzotti Violetto y maracuyá.
+            </p>
+            <div class="scene-price-row">
+              <div class="price-pill">
+                <span class="p-name">Choco Menta</span>
+                <span class="p-val">$5.500</span>
+              </div>
+              <div class="price-pill">
+                <span class="p-name">Caldero de Bruja</span>
+                <span class="p-val">$5.500</span>
+              </div>
+              <div class="price-pill accent">
+                <span class="p-name">Electric Bloom</span>
+                <span class="p-val">$6.000</span>
+              </div>
+            </div>
+            <div class="scene-actions">
+              <button type="button" class="btn btn-primary jump-cat" data-group="autor" data-i18n="m3d.seeAuthor">Ver los 9 de autor</button>
+              <a href="#reservar" class="btn btn-subtle" data-i18n="m3d.bookTable">Reservar mesa</a>
+            </div>
+          </div>
+
+          <div class="scene-copy" data-copy="2">
+            <span class="scene-tag" data-i18n="s2.tag">Cocina del Patio · Para Compartir</span>
+            <h2 class="scene-title">Chorrillanas <span class="serif-italic">&amp; Tablas</span></h2>
+            <p class="scene-desc" data-i18n="s2.desc">
+              Chorrillanas para 2 o 4 personas (mechada, pollo, mixta o vegetariana), tabla mediterránea, empanadas de queso y Pizza Patio.
+            </p>
+            <div class="scene-price-row">
+              <div class="price-pill">
+                <span class="p-name">Chorrillana Mechada (2p)</span>
+                <span class="p-val">$10.000</span>
+              </div>
+              <div class="price-pill">
+                <span class="p-name">Chorrillana Grande (4p)</span>
+                <span class="p-val">$18.000</span>
+              </div>
+              <div class="price-pill accent">
+                <span class="p-name">Tabla Mediterránea</span>
+                <span class="p-val">$7.000</span>
+              </div>
+            </div>
+            <div class="scene-actions">
+              <button type="button" class="btn btn-primary jump-cat" data-group="kc5" data-i18n="m3d.seeKitchen">Explorar cocina</button>
+              <a href="#reservar" class="btn btn-subtle" data-i18n="m3d.bookTable">Reservar mesa</a>
+            </div>
+          </div>
+
+          <div class="scene-copy" data-copy="3">
+            <span class="scene-tag" data-i18n="s3.tag">Arquitectura &amp; Atmósfera · Av. Valparaíso 88</span>
+            <h2 class="scene-title"><span data-i18n="s3.t1">La Casona</span> <span class="serif-italic" data-i18n="s3.t2">Blanca</span></h2>
+            <p class="scene-desc" data-i18n="s3.desc">
+              Arcos mediterráneos, patio iluminado con guirnaldas, escalera neón y salón lounge. Justo frente a San Pedro, para comenzar o alargar la noche.
+            </p>
+            <div class="scene-price-row">
+              <div class="price-pill">
+                <span class="p-name" data-i18n="s3.p1k">Mar – Jue</span>
+                <span class="p-val">16:30–01:00</span>
+              </div>
+              <div class="price-pill">
+                <span class="p-name" data-i18n="s3.p2k">Vie – Sáb</span>
+                <span class="p-val">12:00–04:00</span>
+              </div>
+              <div class="price-pill accent">
+                <span class="p-name" data-i18n="s3.p3k">Domingo</span>
+                <span class="p-val">14:00–00:00</span>
+              </div>
+            </div>
+            <div class="scene-actions">
+              <a href="#la-casona" class="btn btn-primary" data-i18n="m3d.seeGallery">Ver espacios</a>
+              <a href="#reservar" class="btn btn-subtle" data-i18n="m3d.bookTable">Reservar mesa</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Escenario 3D interactivo con capas de profundidad -->
+        <div class="menu3d-viewport" id="menu3dViewport">
+          <div class="stage-ring"></div>
+          <div class="stage-pedestal"></div>
+
+          <!-- Objeto 3D Escena 0: Sangría -->
+          <div class="obj3d" data-obj="0">
+            <div class="obj3d-frame arch-frame">
+              <img src="img/escena-sangria.webp" alt="Sangría Patio en barra nocturna" class="obj3d-img" />
+              <div class="obj3d-sheen"></div>
+            </div>
+            <div class="float-chip chip-top" data-z="75">
+              <span class="chip-label" data-i18n="c0.l1">Maceración</span>
+              <span class="chip-val" data-i18n="c0.v1">Vino Tinto · Frutilla · Fireball</span>
+            </div>
+            <div class="float-chip chip-bottom" data-z="95">
+              <span class="chip-price">$5.500</span>
+              <span class="chip-sub" data-i18n="c0.v2">Copa · Jarra $12.000</span>
+            </div>
+          </div>
+
+          <!-- Objeto 3D Escena 1: Coctelería de Autor -->
+          <div class="obj3d" data-obj="1">
+            <div class="obj3d-frame arch-frame">
+              <img src="img/escena-autor.webp" alt="Cóctel de autor cremoso en Patio Casa Blanca" class="obj3d-img" />
+              <div class="obj3d-sheen"></div>
+            </div>
+            <div class="float-chip chip-top" data-z="75">
+              <span class="chip-label" data-i18n="c1.l1">De Autor</span>
+              <span class="chip-val">Choco Menta · Romeo · Julieta</span>
+            </div>
+            <div class="float-chip chip-bottom" data-z="95">
+              <span class="chip-price">$5.000 – $6.000</span>
+              <span class="chip-sub" data-i18n="c1.v2">9 recetas exclusivas de barra</span>
+            </div>
+          </div>
+
+          <!-- Objeto 3D Escena 2: Cocina -->
+          <div class="obj3d" data-obj="2">
+            <div class="obj3d-frame arch-frame">
+              <img src="img/escena-cocina.webp" alt="Chorrillana real de Patio Casa Blanca" class="obj3d-img" />
+              <div class="obj3d-sheen"></div>
+            </div>
+            <div class="float-chip chip-top" data-z="75">
+              <span class="chip-label" data-i18n="c2.l1">Para 2 o 4 personas</span>
+              <span class="chip-val" data-i18n="c2.v1">Mechada · Pollo · Mixta · Veggie</span>
+            </div>
+            <div class="float-chip chip-bottom" data-z="95">
+              <span class="chip-price">$10.000 – $21.000</span>
+              <span class="chip-sub" data-i18n="c2.v2">Pizzas &amp; Empanadas desde $6.000</span>
+            </div>
+          </div>
+
+          <!-- Objeto 3D Escena 3: La Casona -->
+          <div class="obj3d" data-obj="3">
+            <div class="obj3d-frame arch-frame">
+              <img src="img/escena-casona.webp" alt="Fachada nocturna de Patio Casa Blanca con arcos y guirnaldas" class="obj3d-img" />
+              <div class="obj3d-sheen"></div>
+            </div>
+            <div class="float-chip chip-top" data-z="75">
+              <span class="chip-label">Viña del Mar</span>
+              <span class="chip-val" data-i18n="c3.v1">Av. Valparaíso 88 · Frente a San Pedro</span>
+            </div>
+            <div class="float-chip chip-bottom" data-z="95">
+              <span class="chip-price">@patiocasablancabarcl</span>
+              <span class="chip-sub" data-i18n="c3.v2">Patio · Barra · Salón Lounge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra inferior de progreso de scroll 3D -->
+      <div class="menu3d-progress">
+        <div class="progress-track">
+          <div class="progress-fill" id="menu3dProgressFill"></div>
+        </div>
+        <span class="progress-hint" data-i18n="m3d.hint">Desliza para rotar escenas · o elige arriba</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTA COMPLETA INTERACTIVA (CARGADA DESDE data/carta.json) -->
+  <section class="section carta-section" id="carta-completa">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="menu.eyebrow">Carta Oficial · Actualizada Diciembre 2026</span>
+        <h2 class="section-title"><span data-i18n="menu.title1">Toda nuestra</span> <span class="serif-italic" data-i18n="menu.title2">Carta</span></h2>
+        <p class="section-sub" data-i18n="menu.sub">
+          Explora los precios reales de barra y cocina. Happy Hour de martes a jueves todo el día, y viernes y sábado hasta las 21:30.
+        </p>
+      </div>
+
+      <div class="carta-controls">
+        <div class="tipo-switch" role="group" aria-label="Filtrar por Barra o Cocina">
+          <button type="button" class="tipo-btn active" data-tipo="todos" data-i18n="menu.all">Todo</button>
+          <button type="button" class="tipo-btn" data-tipo="bebida" data-i18n="menu.bar">Barra</button>
+          <button type="button" class="tipo-btn" data-tipo="comida" data-i18n="menu.kitchen">Cocina</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="cartaSearch" placeholder="Buscar trago, sangría, chorrillana..." data-i18n-placeholder="menu.searchPh" aria-label="Buscar en la carta" />
+          <span class="search-count" id="cartaCount"></span>
+        </div>
+      </div>
+
+      <div class="group-pills" id="groupPills" role="tablist" aria-label="Secciones de la carta"></div>
+
+      <div class="carta-grid" id="cartaGrid"></div>
+    </div>
+  </section>
+
+  <!-- LA CASONA — GALERÍA ARQUITECTÓNICA REAL -->
+  <section class="section casona-section" id="la-casona">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="venue.eyebrow">Espacios Reales · Av. Valparaíso 88</span>
+        <h2 class="section-title"><span data-i18n="venue.title1">Recorre</span> <span class="serif-italic" data-i18n="venue.title2">La Casona</span></h2>
+        <p class="section-sub" data-i18n="venue.sub">
+          Desde la terraza al aire libre hasta la barra iluminada, el patio con guirnaldas y el salón lounge del segundo nivel.
+        </p>
+      </div>
+
+      <div class="gallery-mosaic">
+        <figure class="gal-card gal-wide">
+          <img src="img/bar-interior.webp" alt="Barra interior de Patio Casa Blanca con copas y alas de neón" loading="lazy" />
+          <figcaption data-i18n="gal.bar">Barra Principal &amp; Neón Cálido</figcaption>
+        </figure>
+        <figure class="gal-card gal-arch">
+          <img src="img/arco-entrada.webp" alt="Arco de entrada con letrero luminoso Patio Casa Blanca" loading="lazy" />
+          <figcaption data-i18n="gal.arch">El Arco de Entrada</figcaption>
+        </figure>
+        <figure class="gal-card gal-arch">
+          <img src="img/terraza.webp" alt="Entrada al patio con techo verde y guirnaldas" loading="lazy" />
+          <figcaption data-i18n="gal.patio">Patio de Guirnaldas</figcaption>
+        </figure>
+        <figure class="gal-card">
+          <img src="img/escalera.webp" alt="Escalera iluminada hacia el neón Patio Casa Blanca" loading="lazy" />
+          <figcaption data-i18n="gal.stairs">Escalera al Segundo Nivel</figcaption>
+        </figure>
+        <figure class="gal-card">
+          <img src="img/patio-mural.webp" alt="Patio nocturno con mural de gafas neón" loading="lazy" />
+          <figcaption data-i18n="gal.mural">Mural &amp; Noche en el Patio</figcaption>
+        </figure>
+        <figure class="gal-card">
+          <img src="img/salon-corazon.webp" alt="Salón interior con corazón iluminado y espejo Patio Casa Blanca" loading="lazy" />
+          <figcaption data-i18n="gal.heart">Salón Espejo &amp; Corazón</figcaption>
+        </figure>
+        <figure class="gal-card">
+          <img src="img/alas-neon.webp" alt="Alas de neón cálido sobre muro de ladrillo" loading="lazy" />
+          <figcaption data-i18n="gal.wings">Alas de Neón</figcaption>
+        </figure>
+        <figure class="gal-card">
+          <img src="img/terraza-atardecer.webp" alt="Terraza exterior llena de ambiente al atardecer en Viña del Mar" loading="lazy" />
+          <figcaption data-i18n="gal.sunset">Terraza Exterior al Atardecer</figcaption>
+        </figure>
+        <figure class="gal-card">
+          <img src="img/lounge.webp" alt="Salón lounge nocturno con sofás" loading="lazy" />
+          <figcaption data-i18n="gal.lounge">Salón Lounge</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS, HAPPY HOUR Y UBICACIÓN -->
+  <section class="section visit-section" id="visitanos">
+    <div class="container">
+      <div class="visit-grid">
+        <div class="visit-card">
+          <span class="eyebrow" data-i18n="visit.hoursEyebrow">Horarios Oficiales</span>
+          <h3 class="visit-title" data-i18n="visit.hoursTitle">Cuándo venir al patio</h3>
+          <ul class="hours-list">
+            <li><span data-i18n="visit.tueThu">Martes a Jueves</span><strong>16:30 – 01:00</strong></li>
+            <li><span data-i18n="visit.friSat">Viernes y Sábado</span><strong>12:00 – 04:00</strong></li>
+            <li><span data-i18n="visit.sun">Domingo</span><strong>14:00 – 00:00</strong></li>
+            <li class="muted"><span data-i18n="visit.mon">Lunes</span><strong data-i18n="visit.closed">Cerrado</strong></li>
+          </ul>
+          <div class="hh-banner">
+            <span class="hh-badge">Happy Hour</span>
+            <p data-i18n="visit.hhDesc">Martes a jueves todo el día · Viernes y sábado de 12:00 a 21:30. 2× Mojitos, 2× Sangría ($8.000) y Cerveza 1L + Papas ($8.000).</p>
+          </div>
+        </div>
+
+        <div class="visit-card">
+          <span class="eyebrow" data-i18n="visit.locEyebrow">Ubicación &amp; Contacto</span>
+          <h3 class="visit-title">Av. Valparaíso 88, Viña del Mar</h3>
+          <p class="visit-text" data-i18n="visit.locDesc">
+            Ubicados en pleno centro de Viña del Mar, justo frente a Club San Pedro. Ideal para after office, cumpleaños y noches con amigos.
+          </p>
+          <div class="visit-links">
+            <a href="https://www.google.com/maps/search/?api=1&query=-33.023714,-71.561669" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="visit.openMaps">Abrir en Google Maps</a>
+            <a href="https://www.instagram.com/patiocasablancabarcl/" target="_blank" rel="noopener" class="btn btn-ghost">@patiocasablancabarcl</a>
+          </div>
+          <div class="contact-strip">
+            <div>
+              <span class="meta-label">WhatsApp Reservas</span>
+              <a href="https://wa.me/56998604030" target="_blank" rel="noopener" class="meta-val">+56 9 9860 4030</a>
+            </div>
+            <div>
+              <span class="meta-label">Instagram</span>
+              <a href="https://www.instagram.com/patiocasablancabarcl/" target="_blank" rel="noopener" class="meta-val">@patiocasablancabarcl</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVAS + ASISTENTE INTELIGENTE (ES / EN / PT -> MENSAJE FINAL EN ESPAÑOL) -->
+  <section class="section reserve-section" id="reservar">
+    <div class="container">
+      <div class="reserve-wrap">
+        <div class="reserve-intro">
+          <span class="eyebrow" data-i18n="res.eyebrow">Reservas &amp; Celebraciones</span>
+          <h2 class="section-title"><span data-i18n="res.title1">Asegura tu mesa</span> <span class="serif-italic" data-i18n="res.title2">en el patio</span></h2>
+          <p class="section-sub" data-i18n="res.sub">
+            Conversa con nuestro asistente en español, inglés o portugués. Te ayuda con horarios, recomendados y arma tu mensaje de reserva en español listo para enviar al local.
+          </p>
+          <div class="reserve-highlights">
+            <div class="rh-item">
+              <strong data-i18n="res.h1t">After Office &amp; Juntas</strong>
+              <span data-i18n="res.h1d">Mesas en patio con guirnaldas, barra o salón lounge.</span>
+            </div>
+            <div class="rh-item">
+              <strong data-i18n="res.h2t">Cumpleaños &amp; Grupos</strong>
+              <span data-i18n="res.h2d">Indica la ocasión en el asistente para coordinar tu espacio.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Asistente Interactivo de Reservas -->
+        <div class="chat-panel" id="chatPanel">
+          <div class="chat-header">
+            <div class="chat-avatar">
+              <img src="img/logo.png" alt="Patio Casa Blanca" />
+            </div>
+            <div>
+              <div class="chat-title" data-i18n="chat.title">Asistente Patio Casa Blanca</div>
+              <div class="chat-status"><span class="online-dot"></span> <span data-i18n="chat.status">Responde en ES · EN · PT</span></div>
+            </div>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+          <div class="chat-quick" id="chatQuick">
+            <button type="button" class="q-chip" data-q="reservar" data-i18n="chat.qReserve">Quiero reservar mesa</button>
+            <button type="button" class="q-chip" data-q="horarios" data-i18n="chat.qHours">Horarios y Happy Hour</button>
+            <button type="button" class="q-chip" data-q="recomendados" data-i18n="chat.qRecs">Tragos recomendados</button>
+            <button type="button" class="q-chip" data-q="ubicacion" data-i18n="chat.qLoc">¿Dónde están?</button>
+          </div>
+
+          <!-- Formulario rápido dentro del asistente cuando el usuario quiere reservar -->
+          <form class="reserve-form" id="reserveForm">
+            <div class="form-row">
+              <label>
+                <span data-i18n="form.name">Nombre</span>
+                <input type="text" id="resName" required placeholder="Ej: Camila" data-i18n-placeholder="form.namePh" />
+              </label>
+              <label>
+                <span data-i18n="form.guests">Personas</span>
+                <input type="number" id="resGuests" min="1" max="30" value="4" required />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                <span data-i18n="form.date">Fecha</span>
+                <input type="date" id="resDate" required />
+              </label>
+              <label>
+                <span data-i18n="form.time">Hora</span>
+                <input type="time" id="resTime" value="20:30" required />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                <span data-i18n="form.zone">Ambiente</span>
+                <select id="resZone">
+                  <option value="Patio con guirnaldas" data-i18n="form.zPatio">Patio con guirnaldas</option>
+                  <option value="Terraza exterior" data-i18n="form.zTerrace">Terraza exterior</option>
+                  <option value="Salón interior / Barra" data-i18n="form.zInterior">Salón interior / Barra</option>
+                  <option value="Salón Lounge (2° piso)" data-i18n="form.zLounge">Salón Lounge (2° piso)</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="form.note">Ocasión (opcional)</span>
+                <input type="text" id="resNote" placeholder="Cumpleaños, after office..." data-i18n-placeholder="form.notePh" />
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Generar mensaje de reserva</button>
+          </form>
+
+          <div class="chat-input-bar">
+            <input type="text" id="chatInput" placeholder="Escribe tu consulta en español, inglés o portugués..." data-i18n-placeholder="chat.inputPh" aria-label="Mensaje al asistente" />
+            <button type="button" id="chatSendBtn" class="chat-send" aria-label="Enviar">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="Logo Patio Casa Blanca" class="footer-logo" />
+        <div>
+          <strong>Patio Casa Blanca</strong>
+          <p>Av. Valparaíso 88, Viña del Mar (frente a San Pedro) · @patiocasablancabarcl</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <span data-i18n="footer.note">Demo conceptual interactiva 3D · Carta oficial verificada</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

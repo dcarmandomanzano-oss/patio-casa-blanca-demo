@@ -1,0 +1,1629 @@
+{
+  "fuente": "Carta oficial Patio Casa Blanca (PDF Google Drive 03-12-2026)",
+  "fecha": "2026-12-03",
+  "aviso": "Carta oficial del local (PDF enlazado en su Instagram, versión del 08-08-2026), transcrita el 22-10-2026. Precios en pesos chilenos; pueden cambiar sin aviso.",
+  "grupos": [
+    {
+      "id": "promos",
+      "tipo": "bebida",
+      "es": "Promociones",
+      "en": "Deals",
+      "pt": "Promoções"
+    },
+    {
+      "id": "autor",
+      "tipo": "bebida",
+      "es": "Cócteles de autor",
+      "en": "Signature cocktails",
+      "pt": "Coquetéis autorais"
+    },
+    {
+      "id": "mojitos",
+      "tipo": "bebida",
+      "es": "Mojitos",
+      "en": "Mojitos",
+      "pt": "Mojitos"
+    },
+    {
+      "id": "cocteleria",
+      "tipo": "bebida",
+      "es": "Coctelería",
+      "en": "Cocktails",
+      "pt": "Coquetelaria"
+    },
+    {
+      "id": "destilados",
+      "tipo": "bebida",
+      "es": "Destilados",
+      "en": "Spirits",
+      "pt": "Destilados"
+    },
+    {
+      "id": "cervezas",
+      "tipo": "bebida",
+      "es": "Cervezas",
+      "en": "Beers",
+      "pt": "Cervejas"
+    },
+    {
+      "id": "vinos",
+      "tipo": "bebida",
+      "es": "Vinos y sangrías",
+      "en": "Wine & sangria",
+      "pt": "Vinhos e sangrias"
+    },
+    {
+      "id": "sinalcohol",
+      "tipo": "bebida",
+      "es": "Sin alcohol",
+      "en": "Alcohol-free",
+      "pt": "Sem álcool"
+    },
+    {
+      "id": "kc4",
+      "tipo": "comida",
+      "es": "Papas fritas",
+      "en": "Fries",
+      "pt": "Batatas fritas"
+    },
+    {
+      "id": "kc5",
+      "tipo": "comida",
+      "es": "Chorrillanas",
+      "en": "Chorrillanas",
+      "pt": "Chorrillanas"
+    },
+    {
+      "id": "kc6",
+      "tipo": "comida",
+      "es": "Picoteo",
+      "en": "Bites",
+      "pt": "Petiscos"
+    },
+    {
+      "id": "kc7",
+      "tipo": "comida",
+      "es": "Pizzas",
+      "en": "Pizzas",
+      "pt": "Pizzas"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "c1",
+      "grupo": "promos",
+      "tipo": "bebida",
+      "nombre": "Happy hour",
+      "items": [
+        {
+          "nombre": "2 x Mojito tradicional",
+          "precio": 8500
+        },
+        {
+          "nombre": "2 x Mojito pulpa",
+          "precio": 9500,
+          "descripcion": "Frutilla, mango o maracuyá."
+        },
+        {
+          "nombre": "2 x Sangría",
+          "precio": 8000,
+          "descripcion": "Elige entre vino tinto o blanco."
+        },
+        {
+          "nombre": "2 x Reina Gitana",
+          "precio": 7500,
+          "descripcion": "Vodka, jugo de naranja y granadina."
+        },
+        {
+          "nombre": "Cerveza de litro + papas fritas",
+          "precio": 8000,
+          "descripcion": "Escoge entre Heineken o Royal."
+        }
+      ],
+      "nota": "Lunes a jueves todo el día; viernes y sábado de 12:00 a 21:30 hrs."
+    },
+    {
+      "id": "c2",
+      "grupo": "promos",
+      "tipo": "bebida",
+      "nombre": "Promociones de cerveza",
+      "items": [
+        {
+          "nombre": "2 Schop Cristal",
+          "precio": 6000
+        },
+        {
+          "nombre": "2 Schop Heineken",
+          "precio": 8000
+        },
+        {
+          "nombre": "Cerveza 1 Litro (Heineken, Royal, Budweiser o Stella Artois)",
+          "precio": 5500
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "grupo": "promos",
+      "tipo": "bebida",
+      "nombre": "Promociones todo el día",
+      "items": [
+        {
+          "nombre": "2 x Tropical gin o verano",
+          "precio": 13000,
+          "descripcion": "Gin."
+        },
+        {
+          "nombre": "Piscolón",
+          "precio": 4000,
+          "descripcion": "Artesanos 40."
+        },
+        {
+          "nombre": "2 piscolas + Red Bull",
+          "precio": 8000
+        },
+        {
+          "nombre": "2 x piscolas",
+          "precio": 8000,
+          "descripcion": "Mistral, Alto del Carmen o Mal Paso."
+        },
+        {
+          "nombre": "2 x Ramazzotti Spritz",
+          "precio": 11000
+        },
+        {
+          "nombre": "2 x Aperol Spritz",
+          "precio": 11000
+        },
+        {
+          "nombre": "2 x Havana Especial",
+          "precio": 7000
+        },
+        {
+          "nombre": "Golpeados",
+          "precio": 4000,
+          "descripcion": "5 shots de tequila combinados con Canada Dry."
+        },
+        {
+          "nombre": "2 x Tequila margarita",
+          "precio": 6000
+        },
+        {
+          "nombre": "2 x Tequila sunrise",
+          "precio": 7500
+        },
+        {
+          "nombre": "4 shots de tequila",
+          "precio": 5000
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "grupo": "autor",
+      "tipo": "bebida",
+      "nombre": "Cócteles de autor",
+      "items": [
+        {
+          "nombre": "Caldero de Bruja",
+          "precio": 5500,
+          "descripcion": "Vodka de frambuesa, granadina, jugo de limón, curazao rojo y vodka negro."
+        },
+        {
+          "nombre": "Mar de Medianoche",
+          "precio": 5000,
+          "descripcion": "Vodka negro, jugo de limón, syrup simple, triple sec, borde de sal."
+        },
+        {
+          "nombre": "Sueño de Lavanda",
+          "precio": 5500,
+          "descripcion": "Ramazzotti Violetto, jugo de limón, syrup simple, agua soda y Canada Dry."
+        },
+        {
+          "nombre": "Electric Bloom",
+          "precio": 6000,
+          "descripcion": "Ramazzotti Violetto, jugo de limón, syrup simple, pulpa de maracuyá y agua soda."
+        },
+        {
+          "nombre": "Choco Menta",
+          "precio": 5500,
+          "descripcion": "Chocolate, licor de menta, tequila, crema, syrup simple."
+        },
+        {
+          "nombre": "Fruta del Amor",
+          "precio": 5500,
+          "descripcion": "Ramazzotti, vodka, pulpa de maracuyá, granadina y shot de espumante."
+        },
+        {
+          "nombre": "Romeo",
+          "precio": 5500,
+          "descripcion": "Vodka, vino tinto, syrup simple, licor Romeo y Julieta."
+        },
+        {
+          "nombre": "Julieta",
+          "precio": 5500,
+          "descripcion": "Pulpa de frutilla, gin, licor Romeo y Julieta, Canada Dry y agua soda."
+        },
+        {
+          "nombre": "Dulcinea",
+          "precio": 5500,
+          "descripcion": "Vodka, licor Romeo y Julieta, pulpa de maracuyá, Canada Dry, agua soda."
+        }
+      ]
+    },
+    {
+      "id": "c23",
+      "grupo": "mojitos",
+      "tipo": "bebida",
+      "nombre": "Mojitos",
+      "items": [
+        {
+          "nombre": "Mojito tradicional",
+          "precio": 5000,
+          "descripcion": "Limón de pica, syrup, menta, ron blanco, agua soda."
+        },
+        {
+          "nombre": "Mojito vodka tradicional",
+          "precio": 4500,
+          "descripcion": "Limón de pica, syrup, menta, vodka, agua soda."
+        },
+        {
+          "nombre": "Mojito pulpa",
+          "precio": 5500,
+          "descripcion": "Limón de pica, syrup, menta, ron blanco, pulpa a elección."
+        },
+        {
+          "nombre": "Mojito vodka pulpa",
+          "precio": 5000,
+          "descripcion": "Limón de pica, syrup, menta, vodka, pulpa a elección."
+        },
+        {
+          "nombre": "Mojito irlandés",
+          "precio": 4500,
+          "descripcion": "Limón de pica, syrup, menta, whisky, agua soda."
+        },
+        {
+          "nombre": "Mojito black",
+          "precio": 5000,
+          "descripcion": "Limón de pica, syrup, menta, Eristoff Black, agua soda."
+        },
+        {
+          "nombre": "Mojito blue",
+          "precio": 5500,
+          "descripcion": "Limón de pica, menta, curazao blue, ron, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Mojito Ramazzotti",
+          "precio": 6500,
+          "descripcion": "Limón de pica, syrup, menta, Ramazzotti, agua soda."
+        },
+        {
+          "nombre": "Mojito Malibu",
+          "precio": 6500,
+          "descripcion": "Limón de pica, syrup, menta, ron Malibu, agua soda."
+        },
+        {
+          "nombre": "Mojito Jäger",
+          "precio": 6500,
+          "descripcion": "Limón de pica, syrup, menta, Jägermeister, agua tónica."
+        },
+        {
+          "nombre": "Mojito Red Bull",
+          "precio": 6000,
+          "descripcion": "Limón de pica, syrup, menta, ron blanco, Red Bull, agua soda."
+        },
+        {
+          "nombre": "Mojito schop",
+          "precio": 6000,
+          "descripcion": "Limón de pica, syrup, menta, cerveza de barril a elección, agua soda."
+        },
+        {
+          "nombre": "Mojito cerveza",
+          "precio": 6000,
+          "descripcion": "Limón de pica, syrup, menta, cerveza botellín a elección, agua soda."
+        }
+      ]
+    },
+    {
+      "id": "c24",
+      "grupo": "mojitos",
+      "tipo": "bebida",
+      "nombre": "Jarras",
+      "items": [
+        {
+          "nombre": "Jarra mojito tradicional",
+          "precio": 18000
+        },
+        {
+          "nombre": "Jarra mojito pulpa",
+          "precio": 20000
+        }
+      ]
+    },
+    {
+      "id": "c25",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Pisco",
+      "items": [
+        {
+          "nombre": "Panchito",
+          "precio": 4000,
+          "descripcion": "Granadina, jugo de piña, pisco."
+        },
+        {
+          "nombre": "Pisco Manjarate",
+          "precio": 5000,
+          "descripcion": "Pisco, crema, licor de manjar, syrup simple."
+        },
+        {
+          "nombre": "Pisco Orgásmico",
+          "precio": 5500,
+          "descripcion": "Pisco, licor de amaretto, licor de cacao, crema, syrup simple."
+        },
+        {
+          "nombre": "Pisco Chocolate",
+          "precio": 5500,
+          "descripcion": "Pisco, crema, licor de chocolate, syrup simple."
+        },
+        {
+          "nombre": "Pantera Rosa",
+          "precio": 5000,
+          "descripcion": "Pisco, granadina, crema, jugo de piña, syrup simple."
+        },
+        {
+          "nombre": "Fruit Red",
+          "precio": 4500,
+          "descripcion": "Pisco, pulpa de frutilla, jugo de limón, syrup simple."
+        },
+        {
+          "nombre": "Chilcano tradicional",
+          "precio": 4500,
+          "descripcion": "Pisco, jugo de limón, syrup simple, Canada Dry."
+        },
+        {
+          "nombre": "Chilcano sabores",
+          "precio": 5000,
+          "descripcion": "Pisco, syrup simple, jugo de limón, pulpa a elección, Canada Dry."
+        },
+        {
+          "nombre": "Pisco sour nacional",
+          "precio": 3800,
+          "descripcion": "Jugo de limón, pisco, syrup simple."
+        },
+        {
+          "nombre": "Pisco sour Mistral 35",
+          "precio": 4500,
+          "descripcion": "Jugo de limón, Mistral 35, syrup simple."
+        },
+        {
+          "nombre": "Pisco sour Alto 35",
+          "precio": 4500,
+          "descripcion": "Jugo de limón, Alto 35, syrup simple."
+        },
+        {
+          "nombre": "Pisco sour Mal Paso 35",
+          "precio": 4500,
+          "descripcion": "Jugo de limón, Mal Paso 35, syrup simple."
+        },
+        {
+          "nombre": "Mango sour",
+          "precio": 4500,
+          "descripcion": "Pisco, jugo de limón, pulpa de mango, syrup simple."
+        },
+        {
+          "nombre": "Maracuyá sour",
+          "precio": 4500,
+          "descripcion": "Pisco, jugo de limón, pulpa de maracuyá, syrup simple."
+        },
+        {
+          "nombre": "Frutilla sour",
+          "precio": 4500,
+          "descripcion": "Pisco, jugo de limón, pulpa de frutilla, syrup simple."
+        },
+        {
+          "nombre": "Sour Love",
+          "precio": 4000,
+          "descripcion": "Pisco, jugo de limón, granadina, syrup simple."
+        },
+        {
+          "nombre": "Sour Blue",
+          "precio": 4000,
+          "descripcion": "Pisco, jugo de limón, curazao blue, syrup simple."
+        }
+      ]
+    },
+    {
+      "id": "c26",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Ron",
+      "items": [
+        {
+          "nombre": "Ron Love",
+          "precio": 3500,
+          "descripcion": "Ron, jugo de naranja, granadina."
+        },
+        {
+          "nombre": "Gran Amor",
+          "precio": 4800,
+          "descripcion": "Ron, crema, granadina, syrup simple."
+        },
+        {
+          "nombre": "Daiquiri tradicional",
+          "precio": 4000,
+          "descripcion": "Ron, jugo de limón, syrup simple."
+        },
+        {
+          "nombre": "Daiquiri pulpa",
+          "precio": 4500,
+          "descripcion": "Ron, jugo de limón, syrup simple, pulpa a elección."
+        },
+        {
+          "nombre": "Piña colada tradicional",
+          "precio": 5000,
+          "descripcion": "Ron, crema, jugo de piña, esencia de coco, syrup simple, coco rallado."
+        },
+        {
+          "nombre": "Piña colada Malibu",
+          "precio": 5500,
+          "descripcion": "Ron Malibu, crema, jugo de piña, esencia de coco, syrup simple, coco rallado."
+        },
+        {
+          "nombre": "Coco Azul Malibu",
+          "precio": 5500,
+          "descripcion": "Ron Malibu, crema, jugo de piña, curazao blue, syrup simple, coco rallado."
+        },
+        {
+          "nombre": "Banana colada",
+          "precio": 5000,
+          "descripcion": "Ron, licor de banana, crema, syrup simple."
+        },
+        {
+          "nombre": "Frutilla colada",
+          "precio": 5000,
+          "descripcion": "Ron, licor de frutilla, pulpa de frutilla, crema, syrup simple."
+        },
+        {
+          "nombre": "Arándano colado",
+          "precio": 5000,
+          "descripcion": "Ron, licor de cassis, jugo de arándano, crema, syrup simple."
+        },
+        {
+          "nombre": "Ron chocolate",
+          "precio": 5000,
+          "descripcion": "Ron, crema, licor de chocolate, syrup simple."
+        },
+        {
+          "nombre": "Orgasmo manjar ron",
+          "precio": 5500,
+          "descripcion": "Ron, crema, amaretto, cacao, licor de manjar, syrup simple."
+        },
+        {
+          "nombre": "Caipirísima",
+          "precio": 3500,
+          "descripcion": "Limón de pica, ron, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Café tropical",
+          "precio": 5000,
+          "descripcion": "Ron, licor de café, amaretto, crema, syrup simple."
+        }
+      ]
+    },
+    {
+      "id": "c27",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Tequila",
+      "items": [
+        {
+          "nombre": "Margarita nacional",
+          "precio": 4000,
+          "descripcion": "Tequila, jugo de limón, triple sec, syrup simple, borde de sal."
+        },
+        {
+          "nombre": "Margarita internacional",
+          "precio": 4500,
+          "descripcion": "Tequila Merendero, jugo de limón, triple sec, syrup simple, borde de sal."
+        },
+        {
+          "nombre": "Margarita Sombrero Negro",
+          "precio": 5000,
+          "descripcion": "Tequila Sombrero Negro, jugo de limón, triple sec, syrup simple, borde de sal."
+        },
+        {
+          "nombre": "Margarita blue",
+          "precio": 5000,
+          "descripcion": "Tequila, jugo de limón, curazao blue, syrup simple, borde de sal."
+        },
+        {
+          "nombre": "Margarita blue Sombrero Negro",
+          "precio": 5500,
+          "descripcion": "Tequila Sombrero Negro, jugo de limón, curazao blue, syrup simple, borde de sal."
+        },
+        {
+          "nombre": "Margarita red",
+          "precio": 4500,
+          "descripcion": "Tequila, jugo de limón, curazao red, syrup simple, borde de sal."
+        },
+        {
+          "nombre": "Tequila maracuyá",
+          "precio": 5000,
+          "descripcion": "Tequila, jugo de limón, pulpa de maracuyá, syrup simple."
+        },
+        {
+          "nombre": "Tequila mango",
+          "precio": 5000,
+          "descripcion": "Tequila, jugo de limón, pulpa de mango, syrup simple."
+        },
+        {
+          "nombre": "Tequila frutos rojos",
+          "precio": 5000,
+          "descripcion": "Tequila, jugo de limón, pulpa de frutilla, syrup simple."
+        },
+        {
+          "nombre": "Laguna Azul",
+          "precio": 4500,
+          "descripcion": "Tequila, jugo de limón, curazao azul, syrup simple."
+        },
+        {
+          "nombre": "Tequiroska",
+          "precio": 3500,
+          "descripcion": "Tequila, limón de pica, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Orgasmo chocolate tequila",
+          "precio": 5500,
+          "descripcion": "Tequila, crema, licor de chocolate, cacao, amaretto, syrup simple."
+        },
+        {
+          "nombre": "Orgasmo mexicano",
+          "precio": 5500,
+          "descripcion": "Tequila, crema, licor de cacao, licor amaretto, syrup simple."
+        },
+        {
+          "nombre": "Orgasmo menta",
+          "precio": 5500,
+          "descripcion": "Tequila, crema, licor de menta, licor cacao, syrup simple."
+        },
+        {
+          "nombre": "Orgasmo manjar",
+          "precio": 5500,
+          "descripcion": "Tequila, crema, licor de manjar, licor de amaretto, syrup simple."
+        },
+        {
+          "nombre": "Tequila sunrise",
+          "precio": 4500,
+          "descripcion": "Tequila, jugo de naranja, granadina."
+        },
+        {
+          "nombre": "Cactus",
+          "precio": 5000,
+          "descripcion": "Tequila, crema, jugo de piña, jugo de naranja, licor de menta, syrup simple."
+        }
+      ]
+    },
+    {
+      "id": "c28",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Gin",
+      "items": [
+        {
+          "nombre": "Tropical gin",
+          "precio": 7000,
+          "descripcion": "Gin, pulpa de maracuyá, Red Bull Yellow."
+        },
+        {
+          "nombre": "Gin verano",
+          "precio": 7000,
+          "descripcion": "Gin, pulpa de frutilla, Red Bull Sandía."
+        },
+        {
+          "nombre": "Negroni",
+          "precio": 6500,
+          "descripcion": "Gin, vermut rosso, Campari."
+        },
+        {
+          "nombre": "Dama Blanca",
+          "precio": 5500,
+          "descripcion": "Gin, jugo de limón, Ramazzotti, syrup simple."
+        },
+        {
+          "nombre": "Tom Collins nacional",
+          "precio": 4500,
+          "descripcion": "Gin nacional, jugo de limón, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Tom Collins premium",
+          "precio": 5500,
+          "descripcion": "Gin a elección, jugo de limón, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Caribe",
+          "precio": 5500,
+          "descripcion": "Gin, pulpa de maracuyá, syrup simple, espumante."
+        },
+        {
+          "nombre": "Actitud",
+          "precio": 5500,
+          "descripcion": "Gin, crema, licor de chocolate, syrup simple."
+        },
+        {
+          "nombre": "Dulzura",
+          "precio": 5500,
+          "descripcion": "Gin, crema, licor de manjar, syrup simple."
+        },
+        {
+          "nombre": "Gin Gordon",
+          "precio": 4500,
+          "descripcion": "Gin, pepino, Canada Dry."
+        },
+        {
+          "nombre": "Tropicalissimo",
+          "precio": 5500,
+          "descripcion": "Gin, jugo de piña, ron Malibu, pulpa de maracuyá, syrup simple, espumante."
+        }
+      ]
+    },
+    {
+      "id": "c29",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Vodka",
+      "items": [
+        {
+          "nombre": "Ruso blanco",
+          "precio": 5000,
+          "descripcion": "Crema, vodka, licor de café, syrup simple."
+        },
+        {
+          "nombre": "Ruso negro",
+          "precio": 4000,
+          "descripcion": "Vodka, licor de café."
+        },
+        {
+          "nombre": "Caipiroska",
+          "precio": 3500,
+          "descripcion": "Limón de pica, vodka, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Marihuana",
+          "precio": 4500,
+          "descripcion": "Jugo de limón, vodka, tequila, granadina, syrup simple, licor de menta."
+        },
+        {
+          "nombre": "Reina Gitana",
+          "precio": 4500,
+          "descripcion": "Vodka, jugo de naranja, granadina."
+        },
+        {
+          "nombre": "Cosmopolitan",
+          "precio": 4500,
+          "descripcion": "Vodka, jugo de arándanos, triple sec, jugo de limón, syrup simple."
+        },
+        {
+          "nombre": "Sex on the Beach",
+          "precio": 4500,
+          "descripcion": "Vodka, jugo de naranja, jugo de durazno, cassis, granadina."
+        },
+        {
+          "nombre": "Orgasmo ruso",
+          "precio": 5500,
+          "descripcion": "Vodka, crema, licor de amaretto, licor de cacao, syrup simple."
+        },
+        {
+          "nombre": "Vodka chocolate",
+          "precio": 5500,
+          "descripcion": "Vodka, crema, licor de chocolate, syrup simple."
+        },
+        {
+          "nombre": "Orgasmo chocolate vodka",
+          "precio": 5500,
+          "descripcion": "Vodka, crema, licor de chocolate, licor de amaretto, licor de cacao, syrup simple."
+        },
+        {
+          "nombre": "Espresso Martini",
+          "precio": 5000,
+          "descripcion": "Vodka, licor de café, shot de espresso, syrup simple."
+        }
+      ]
+    },
+    {
+      "id": "c30",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Spritz",
+      "items": [
+        {
+          "nombre": "Ramazzotti Spritz",
+          "precio": 6000,
+          "descripcion": "Ramazzotti, espumante, agua soda."
+        },
+        {
+          "nombre": "Ramazzotti Violetta",
+          "precio": 6000,
+          "descripcion": "Ramazzotti Violetto, espumante, agua soda."
+        },
+        {
+          "nombre": "Aperol Spritz",
+          "precio": 6000,
+          "descripcion": "Aperol, espumante, agua soda."
+        },
+        {
+          "nombre": "Ramazzotti de Bosque",
+          "precio": 6000,
+          "descripcion": "Ramazzotti, espumante, pulpa frutos rojos."
+        },
+        {
+          "nombre": "Ramazzotti Orange",
+          "precio": 6000,
+          "descripcion": "Ramazzotti, gin, agua tónica, rodajas de limón y naranja."
+        },
+        {
+          "nombre": "Rosato Fresco",
+          "precio": 6000,
+          "descripcion": "Ramazzotti, vodka, tónica, rodajas de naranja."
+        },
+        {
+          "nombre": "Aperol Orange",
+          "precio": 6000,
+          "descripcion": "Aperol, espumante, jugo de naranja."
+        },
+        {
+          "nombre": "Aperol Gin-Tonic",
+          "precio": 6000,
+          "descripcion": "Aperol, gin, agua tónica, rodajas de limón y naranja."
+        },
+        {
+          "nombre": "Campari Spritz",
+          "precio": 6000,
+          "descripcion": "Campari, espumante, agua soda, rodajas de naranja."
+        },
+        {
+          "nombre": "Spritz Flor de Sauco",
+          "precio": 6000,
+          "descripcion": "Flor de sauco, espumante, agua soda."
+        }
+      ]
+    },
+    {
+      "id": "c31",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Jägermeister",
+      "items": [
+        {
+          "nombre": "Escolta",
+          "precio": 7000,
+          "descripcion": "Jägermeister, gin, Red Bull tradicional."
+        },
+        {
+          "nombre": "Jäger Boom",
+          "precio": 6000,
+          "descripcion": "Jägermeister, Red Bull tradicional."
+        },
+        {
+          "nombre": "Jäger Sour",
+          "precio": 5000,
+          "descripcion": "Jägermeister, jugo de limón, syrup simple, agua tónica."
+        },
+        {
+          "nombre": "Shot Jägermeister",
+          "precio": 3500
+        },
+        {
+          "nombre": "Trío Jägermeister",
+          "precio": 9000,
+          "descripcion": "3 shots de Jägermeister."
+        }
+      ]
+    },
+    {
+      "id": "c32",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Campari",
+      "items": [
+        {
+          "nombre": "Campari roca",
+          "precio": 4000,
+          "descripcion": "Campari a las rocas."
+        },
+        {
+          "nombre": "Campari cola",
+          "precio": 4500,
+          "descripcion": "Campari, Coca-Cola, rodaja de naranja."
+        },
+        {
+          "nombre": "Campari naranja",
+          "precio": 4500,
+          "descripcion": "Campari, jugo de naranja, rodajas de naranja."
+        },
+        {
+          "nombre": "Campari energética",
+          "precio": 5500,
+          "descripcion": "Campari, Red Bull tradicional."
+        }
+      ]
+    },
+    {
+      "id": "c33",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Amaretto",
+      "items": [
+        {
+          "nombre": "Amaretto sour",
+          "precio": 4000,
+          "descripcion": "Licor de amaretto, jugo de limón, syrup simple."
+        },
+        {
+          "nombre": "Padrastro",
+          "precio": 4000,
+          "descripcion": "Amaretto, whisky."
+        },
+        {
+          "nombre": "Madrastra",
+          "precio": 4000,
+          "descripcion": "Amaretto, vodka."
+        }
+      ]
+    },
+    {
+      "id": "c34",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Cachaza",
+      "items": [
+        {
+          "nombre": "Caipirinha",
+          "precio": 4000,
+          "descripcion": "Limón de pica, cachaza, syrup simple, agua soda."
+        }
+      ]
+    },
+    {
+      "id": "c35",
+      "grupo": "cocteleria",
+      "tipo": "bebida",
+      "nombre": "Whisky",
+      "items": [
+        {
+          "nombre": "Drambuie on the rocks",
+          "precio": 5500,
+          "descripcion": "Drambuie servido a las rocas."
+        },
+        {
+          "nombre": "Johnnie Walker Rojo + Red Bull",
+          "precio": 7000
+        },
+        {
+          "nombre": "Clavo oxidado Johnnie Red",
+          "precio": 7500,
+          "descripcion": "Whisky Johnnie Rojo, Drambuie, clavo de olor, twist de naranja."
+        },
+        {
+          "nombre": "Clavo oxidado Johnnie Black",
+          "precio": 9000,
+          "descripcion": "Whisky Johnnie Black, Drambuie, clavo de olor, twist de naranja."
+        },
+        {
+          "nombre": "Clavo oxidado Jack Daniel's",
+          "precio": 9000,
+          "descripcion": "Whisky Jack Daniel's, Drambuie, clavo de olor, twist de naranja."
+        },
+        {
+          "nombre": "Banana Crack",
+          "precio": 9000,
+          "descripcion": "Jack Daniel's Honey, licor de banana, Red Bull."
+        },
+        {
+          "nombre": "Manhattan",
+          "precio": 4200,
+          "descripcion": "Whisky, vermouth rosso."
+        },
+        {
+          "nombre": "Whisky sour",
+          "precio": 4000,
+          "descripcion": "Whisky, jugo de limón, syrup simple."
+        },
+        {
+          "nombre": "Johnnie sour",
+          "precio": 6000,
+          "descripcion": "Whisky Johnnie Red, jugo de limón, syrup simple."
+        },
+        {
+          "nombre": "Old Fashioned",
+          "precio": 4000,
+          "descripcion": "Angostura, azúcar, whisky, agua, twist de naranja."
+        },
+        {
+          "nombre": "Old Fashioned Johnnie",
+          "precio": 6000,
+          "descripcion": "Angostura, azúcar, whisky Johnnie Red, agua, twist de naranja."
+        },
+        {
+          "nombre": "John Collins",
+          "precio": 4500,
+          "descripcion": "Whisky, jugo de limón, syrup simple, agua soda."
+        },
+        {
+          "nombre": "John Collins Apple",
+          "precio": 6000,
+          "descripcion": "Whisky Jack Apple, jugo de limón, syrup simple, agua tónica."
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Ron",
+      "items": [
+        {
+          "nombre": "Havana Añejo Reserva",
+          "precio": 5000
+        },
+        {
+          "nombre": "Havana Especial",
+          "precio": 4500
+        },
+        {
+          "nombre": "Malibu",
+          "precio": 4500
+        },
+        {
+          "nombre": "Abuelo",
+          "precio": 4000
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Vodka",
+      "items": [
+        {
+          "nombre": "Stolichnaya",
+          "precio": 4300
+        },
+        {
+          "nombre": "Absolut Blue",
+          "precio": 5000
+        },
+        {
+          "nombre": "Eristoff Black",
+          "precio": 4300
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Gin",
+      "items": [
+        {
+          "nombre": "Tanqueray",
+          "precio": 5000
+        },
+        {
+          "nombre": "Beefeater",
+          "precio": 5000
+        },
+        {
+          "nombre": "Bombay",
+          "precio": 5000
+        },
+        {
+          "nombre": "Kantal",
+          "precio": 5000
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Pisco",
+      "items": [
+        {
+          "nombre": "Mistral 35",
+          "precio": 4300
+        },
+        {
+          "nombre": "Mistral Nobel",
+          "precio": 5700
+        },
+        {
+          "nombre": "Alto del Carmen 35",
+          "precio": null,
+          "descripcion": "Precio no indicado en la carta; consultar."
+        },
+        {
+          "nombre": "Mal Paso 35",
+          "precio": 4300
+        },
+        {
+          "nombre": "Piscolón Mistral, Alto o Mal Paso",
+          "precio": 6500
+        },
+        {
+          "nombre": "Botella Mistral 35",
+          "precio": 55000,
+          "descripcion": "Incluye 5 bebidas."
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Tequila",
+      "items": [
+        {
+          "nombre": "Tequila nacional",
+          "precio": 1500
+        },
+        {
+          "nombre": "Tequila Merendero",
+          "precio": 2500
+        },
+        {
+          "nombre": "Tequila Senda Real",
+          "precio": 3000
+        },
+        {
+          "nombre": "Tequila Sombrero Negro",
+          "precio": 3500
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Whisky",
+      "items": [
+        {
+          "nombre": "Johnnie Walker Red Label",
+          "precio": 4500
+        },
+        {
+          "nombre": "Johnnie Walker Black Label",
+          "precio": 6500
+        },
+        {
+          "nombre": "Ballantine's",
+          "precio": 4500
+        },
+        {
+          "nombre": "Jack Daniel's",
+          "precio": 6500
+        },
+        {
+          "nombre": "Jack Daniel's Honey",
+          "precio": 6500
+        },
+        {
+          "nombre": "Jack Daniel's Apple",
+          "precio": 6500
+        },
+        {
+          "nombre": "Jack Daniel's Fire",
+          "precio": 6500
+        },
+        {
+          "nombre": "Fireball",
+          "precio": 4500
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "grupo": "destilados",
+      "tipo": "bebida",
+      "nombre": "Fernet",
+      "items": [
+        {
+          "nombre": "Fernet Branca",
+          "precio": 4500
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "grupo": "cervezas",
+      "tipo": "bebida",
+      "nombre": "Schop de cerveza 500 cc",
+      "items": [
+        {
+          "nombre": "Schop Calafate",
+          "precio": 6500
+        },
+        {
+          "nombre": "Schop Torobayo",
+          "precio": 6500
+        },
+        {
+          "nombre": "Schop Cristal",
+          "precio": 3500
+        },
+        {
+          "nombre": "Schop Heineken",
+          "precio": 4500
+        }
+      ]
+    },
+    {
+      "id": "c17",
+      "grupo": "cervezas",
+      "tipo": "bebida",
+      "nombre": "Pitcher de cerveza 1,7 L",
+      "items": [
+        {
+          "nombre": "Pitcher Cristal",
+          "precio": 10000
+        },
+        {
+          "nombre": "Pitcher Heineken",
+          "precio": 14000
+        }
+      ]
+    },
+    {
+      "id": "c19",
+      "grupo": "cervezas",
+      "tipo": "bebida",
+      "nombre": "Botellas de cerveza 1 L",
+      "items": [
+        {
+          "nombre": "Royal 1 L",
+          "precio": 5500
+        },
+        {
+          "nombre": "Heineken 1 L",
+          "precio": 5500
+        },
+        {
+          "nombre": "Stella Artois 1 L",
+          "precio": 5500
+        },
+        {
+          "nombre": "Budweiser 1 L",
+          "precio": 5500
+        }
+      ]
+    },
+    {
+      "id": "c20",
+      "grupo": "cervezas",
+      "tipo": "bebida",
+      "nombre": "Botellines de cerveza 330 cc",
+      "items": [
+        {
+          "nombre": "Corona",
+          "precio": 3500
+        },
+        {
+          "nombre": "Heineken",
+          "precio": 3300
+        },
+        {
+          "nombre": "Royal",
+          "precio": 3300
+        },
+        {
+          "nombre": "Cusqueña Lager",
+          "precio": 3000
+        },
+        {
+          "nombre": "Coors",
+          "precio": 3000
+        },
+        {
+          "nombre": "Kunstmann Miel",
+          "precio": 4000
+        },
+        {
+          "nombre": "Kunstmann Arándano",
+          "precio": 4000
+        }
+      ]
+    },
+    {
+      "id": "c21",
+      "grupo": "cervezas",
+      "tipo": "bebida",
+      "nombre": "Botellines artesanales 500 cc",
+      "items": [
+        {
+          "nombre": "Austral Calafate",
+          "precio": 6500
+        },
+        {
+          "nombre": "Kunstmann Torobayo",
+          "precio": 6500
+        },
+        {
+          "nombre": "Kunstmann Miel 500 cc",
+          "precio": 6500
+        },
+        {
+          "nombre": "Dolbek Maqui",
+          "precio": 6500
+        }
+      ]
+    },
+    {
+      "id": "c22",
+      "grupo": "cervezas",
+      "tipo": "bebida",
+      "nombre": "Micheladas",
+      "items": [
+        {
+          "nombre": "Base chelada o michelada",
+          "precio": 1300
+        },
+        {
+          "nombre": "Base michelada inglesa",
+          "precio": 1500
+        },
+        {
+          "nombre": "Base michelada tabasco",
+          "precio": 1500
+        },
+        {
+          "nombre": "Base michelada completa",
+          "precio": 1800
+        }
+      ]
+    },
+    {
+      "id": "c36",
+      "grupo": "vinos",
+      "tipo": "bebida",
+      "nombre": "Vinos",
+      "items": [
+        {
+          "nombre": "Oveja Negra Carmenere",
+          "precio": 9000
+        },
+        {
+          "nombre": "Oveja Negra Cabernet",
+          "precio": 10000
+        },
+        {
+          "nombre": "Oveja Negra Ensamblaje",
+          "precio": 9000
+        },
+        {
+          "nombre": "Casillero del Diablo Cabernet",
+          "precio": 9000
+        },
+        {
+          "nombre": "Casillero del Diablo Carmenere",
+          "precio": 9000
+        },
+        {
+          "nombre": "Marqués de Casa Concha Cabernet",
+          "precio": 15000
+        },
+        {
+          "nombre": "Marqués de Casa Concha Carmenere",
+          "precio": 15000
+        }
+      ]
+    },
+    {
+      "id": "c37",
+      "grupo": "vinos",
+      "tipo": "bebida",
+      "nombre": "Cócteles con vino",
+      "items": [
+        {
+          "nombre": "Sangría vino tinto",
+          "precio": 4500,
+          "descripcion": "Vino tinto macerado con jugo de piña, naranja y syrup simple."
+        },
+        {
+          "nombre": "Sangría vino blanco",
+          "precio": 4500,
+          "descripcion": "Vino blanco macerado con maracuyá y syrup simple."
+        },
+        {
+          "nombre": "Sangría Patio",
+          "precio": 5500,
+          "descripcion": "Vino tinto macerado con frutilla, pisco, Fireball y syrup simple."
+        },
+        {
+          "nombre": "Melvin",
+          "precio": 4500,
+          "descripcion": "Vino blanco, licor de melón, espumante, syrup simple."
+        },
+        {
+          "nombre": "Jarra de sangría",
+          "precio": 12000
+        }
+      ]
+    },
+    {
+      "id": "c38",
+      "grupo": "sinalcohol",
+      "tipo": "bebida",
+      "nombre": "Bebidas y jugos",
+      "items": [
+        {
+          "nombre": "Coca-Cola original",
+          "precio": 1800
+        },
+        {
+          "nombre": "Coca-Cola Zero",
+          "precio": 1800
+        },
+        {
+          "nombre": "Sprite",
+          "precio": 1800
+        },
+        {
+          "nombre": "Fanta",
+          "precio": 1800
+        },
+        {
+          "nombre": "Agua tónica",
+          "precio": 1500
+        },
+        {
+          "nombre": "Agua mineral con gas o sin gas",
+          "precio": 1800
+        },
+        {
+          "nombre": "Jugo de pulpa",
+          "precio": 4500,
+          "descripcion": "Frutilla, mango o maracuyá."
+        },
+        {
+          "nombre": "Limonadas",
+          "precio": 4500,
+          "descripcion": "Tradicional o menta."
+        }
+      ]
+    },
+    {
+      "id": "c39",
+      "grupo": "sinalcohol",
+      "tipo": "bebida",
+      "nombre": "Mocktails y cervezas cero",
+      "items": [
+        {
+          "nombre": "Mojito tradicional sin alcohol",
+          "precio": 4000
+        },
+        {
+          "nombre": "Mojito pulpa sin alcohol",
+          "precio": 4500
+        },
+        {
+          "nombre": "Mojito Red Bull sin alcohol",
+          "precio": 5000
+        },
+        {
+          "nombre": "Piña colada sin alcohol",
+          "precio": 4000
+        },
+        {
+          "nombre": "Red Bull variedades",
+          "precio": 3000
+        },
+        {
+          "nombre": "Mojito cerveza cero",
+          "precio": 5000,
+          "descripcion": "Cerveza cero a elección, limón de pica, syrup simple, agua soda."
+        },
+        {
+          "nombre": "Cristal Cero",
+          "precio": 3000
+        },
+        {
+          "nombre": "Heineken Cero",
+          "precio": 3000
+        },
+        {
+          "nombre": "Corona Cero",
+          "precio": 3000
+        },
+        {
+          "nombre": "Becks Cero",
+          "precio": 3000
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "grupo": "kc4",
+      "tipo": "comida",
+      "nombre": "Papas fritas",
+      "items": [
+        {
+          "nombre": "Porción de papitas Individual",
+          "precio": 4500,
+          "desc": "Escoge entre tradicional, orégano o merkén."
+        },
+        {
+          "nombre": "Porción de papitas Mediana",
+          "precio": 5800,
+          "desc": "Escoge entre tradicional, orégano o merkén."
+        },
+        {
+          "nombre": "Porción de papitas Grandes",
+          "precio": 8000,
+          "desc": "Escoge entre tradicional, orégano o merkén."
+        },
+        {
+          "nombre": "Papas queso",
+          "precio": 7000
+        },
+        {
+          "nombre": "Papas champiñón",
+          "precio": 7000
+        },
+        {
+          "nombre": "Papas champiñón queso",
+          "precio": 8000
+        },
+        {
+          "nombre": "Salchipapas",
+          "precio": 6500
+        },
+        {
+          "nombre": "Papas napolitanas",
+          "precio": 7500,
+          "desc": "Papas, queso, tomate cherry y jamón."
+        },
+        {
+          "nombre": "Papas mechadas",
+          "precio": 8500,
+          "desc": "Papas, queso y carne mechada."
+        },
+        {
+          "nombre": "Papas pollo bechamel",
+          "precio": 8500
+        },
+        {
+          "nombre": "Papas achoclonadas",
+          "precio": 7000,
+          "desc": "Papas, salsa bechamel y choclo."
+        },
+        {
+          "nombre": "Papas fugazza",
+          "precio": 7000,
+          "desc": "Papas, queso y cebolla caramelizada."
+        },
+        {
+          "nombre": "Papas mediterráneas",
+          "precio": 7500,
+          "desc": "Papas, queso, aceitunas, champiñones y tomate cherry salteados."
+        }
+      ],
+      "nota": "Porción de papas: escoge entre tradicional, orégano o merkén."
+    },
+    {
+      "id": "c5",
+      "grupo": "kc5",
+      "tipo": "comida",
+      "nombre": "Chorrillanas",
+      "items": [
+        {
+          "nombre": "Chorrillana Mechada (2 personas)",
+          "precio": 10000,
+          "desc": "Papas, carne mechada, salchicha, chorizo, cebolla, queso y huevo."
+        },
+        {
+          "nombre": "Chorrillana de Pollo (2 personas)",
+          "precio": 10000,
+          "desc": "Papas, pollo, salchicha, chorizo, cebolla, queso y huevo."
+        },
+        {
+          "nombre": "Chorrillana Mixta (2 personas)",
+          "precio": 13000,
+          "desc": "Papas, carne mechada, pollo, salchicha, chorizo, cebolla, queso y huevo."
+        },
+        {
+          "nombre": "Chorrillana Mechada Grande (4 personas)",
+          "precio": 18000,
+          "desc": "Papas, carne mechada, chorizo, salchicha, cebolla, huevo y queso."
+        },
+        {
+          "nombre": "Chorrillana Pollo Grande (4 personas)",
+          "precio": 18000,
+          "desc": "Papas, pollo, chorizo, salchicha, cebolla, huevo y queso."
+        },
+        {
+          "nombre": "Chorrillana Mixta Grande (4 personas)",
+          "precio": 21000,
+          "desc": "Papas, pollo, carne mechada, chorizo, salchicha, cebolla, queso y huevo."
+        },
+        {
+          "nombre": "Chorrillana Vegetariana (2 personas)",
+          "precio": 8500,
+          "desc": "Papas, pimentón, champiñón, cebolla, tomate, queso y huevo."
+        },
+        {
+          "nombre": "Chorrillana Vegetariana Grande (4 personas)",
+          "precio": 15000,
+          "desc": "Papas, pimentón, champiñón, cebolla, tomate, queso y huevo."
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "grupo": "kc6",
+      "tipo": "comida",
+      "nombre": "Picoteo del patio",
+      "items": [
+        {
+          "nombre": "Empanadas de queso",
+          "precio": 6000
+        },
+        {
+          "nombre": "Sopaipillas",
+          "precio": 4000,
+          "desc": "Con pebre o mostaza miel."
+        },
+        {
+          "nombre": "Tabla mediterránea",
+          "precio": 7000,
+          "desc": "Queso, jamón, tomate cherry y aceituna."
+        },
+        {
+          "nombre": "Quesadillas de mechada",
+          "precio": 7000
+        },
+        {
+          "nombre": "Quesadillas de olivas",
+          "precio": 6500
+        },
+        {
+          "nombre": "Quesadillas de champiñón",
+          "precio": 6500
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "grupo": "kc7",
+      "tipo": "comida",
+      "nombre": "Pizzas",
+      "items": [
+        {
+          "nombre": "Pizza Champiñón",
+          "precio": 8000,
+          "desc": "Queso, tomate y champiñón."
+        },
+        {
+          "nombre": "Pizza Fugazza",
+          "precio": 8000,
+          "desc": "Queso y cebolla caramelizada."
+        },
+        {
+          "nombre": "Pizza Napolitana",
+          "precio": 10000,
+          "desc": "Queso, tomate y jamón."
+        },
+        {
+          "nombre": "Pizza Pepperoni",
+          "precio": 10000,
+          "desc": "Pepperoni, queso y salsa de tomate."
+        },
+        {
+          "nombre": "Pizza Patio",
+          "precio": 11000,
+          "desc": "Queso, cebolla caramelizada, carne mechada y champiñón."
+        }
+      ]
+    }
+  ]
+}
